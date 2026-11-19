@@ -1,0 +1,8970 @@
+{
+  "environment": {
+    "python": "3.13.17",
+    "platform": "macOS-26.6-arm64-arm-64bit-Mach-O"
+  },
+  "design": {
+    "opponent": "RoxannePlayer",
+    "seeds": [
+      101,
+      102,
+      103,
+      104
+    ],
+    "colors": [
+      "X",
+      "O"
+    ],
+    "exploration": "sqrt(2)",
+    "per_move_safety_budget_seconds": 55,
+    "note": "终局连续两次 pass 也计入 passes；胜率为胜局数/总局数。"
+  },
+  "summary": [
+    {
+      "policy": "random",
+      "iterations": 16,
+      "games": 8,
+      "wins": 6,
+      "draws": 0,
+      "losses": 2,
+      "win_rate": 0.75,
+      "score_rate": 0.75,
+      "mean_disc_margin": -3.5,
+      "mean_move_seconds": 0.06877173173275528,
+      "max_move_seconds": 0.13950862499768846,
+      "budget_cutoffs": 0
+    },
+    {
+      "policy": "random",
+      "iterations": 64,
+      "games": 8,
+      "wins": 8,
+      "draws": 0,
+      "losses": 0,
+      "win_rate": 1.0,
+      "score_rate": 1.0,
+      "mean_disc_margin": 15.75,
+      "mean_move_seconds": 0.2632182631931467,
+      "max_move_seconds": 0.6039951669954462,
+      "budget_cutoffs": 0
+    },
+    {
+      "policy": "roxanne",
+      "iterations": 16,
+      "games": 8,
+      "wins": 8,
+      "draws": 0,
+      "losses": 0,
+      "win_rate": 1.0,
+      "score_rate": 1.0,
+      "mean_disc_margin": 7.25,
+      "mean_move_seconds": 0.0644647020725221,
+      "max_move_seconds": 0.1314180839981418,
+      "budget_cutoffs": 0
+    },
+    {
+      "policy": "roxanne",
+      "iterations": 64,
+      "games": 8,
+      "wins": 8,
+      "draws": 0,
+      "losses": 0,
+      "win_rate": 1.0,
+      "score_rate": 1.0,
+      "mean_disc_margin": 16.5,
+      "mean_move_seconds": 0.24876976224145292,
+      "max_move_seconds": 0.5114087090041721,
+      "budget_cutoffs": 0
+    }
+  ],
+  "games": [
+    {
+      "policy": "random",
+      "iterations": 16,
+      "seed": 101,
+      "ai_color": "X",
+      "outcome": "win",
+      "black": 33,
+      "white": 31,
+      "ai_disc_margin": 2,
+      "moves": 60,
+      "passes": 3,
+      "ai_total_seconds": 2.007704335046583,
+      "ai_moves": 31,
+      "max_move_seconds": 0.1337681250006426,
+      "total_iterations": 496,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "XXOOOOOO",
+        "XOXOXOOX",
+        "XOXXOOOX",
+        "XOOOXOOX",
+        "XOXOXOXX",
+        "XXOXXXXX",
+        "XXXXXXXX",
+        "OOOOOOOO"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "D3"
+        },
+        {
+          "color": "O",
+          "action": "C3"
+        },
+        {
+          "color": "X",
+          "action": "B3"
+        },
+        {
+          "color": "O",
+          "action": "E3"
+        },
+        {
+          "color": "X",
+          "action": "F3"
+        },
+        {
+          "color": "O",
+          "action": "D6"
+        },
+        {
+          "color": "X",
+          "action": "F6"
+        },
+        {
+          "color": "O",
+          "action": "F5"
+        },
+        {
+          "color": "X",
+          "action": "F4"
+        },
+        {
+          "color": "O",
+          "action": "G3"
+        },
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "C4"
+        },
+        {
+          "color": "X",
+          "action": "B5"
+        },
+        {
+          "color": "O",
+          "action": "A3"
+        },
+        {
+          "color": "X",
+          "action": "E2"
+        },
+        {
+          "color": "O",
+          "action": "C5"
+        },
+        {
+          "color": "X",
+          "action": "B2"
+        },
+        {
+          "color": "O",
+          "action": "F1"
+        },
+        {
+          "color": "X",
+          "action": "H3"
+        },
+        {
+          "color": "O",
+          "action": "A6"
+        },
+        {
+          "color": "X",
+          "action": "D2"
+        },
+        {
+          "color": "O",
+          "action": "C1"
+        },
+        {
+          "color": "X",
+          "action": "A1"
+        },
+        {
+          "color": "O",
+          "action": "F2"
+        },
+        {
+          "color": "X",
+          "action": "B4"
+        },
+        {
+          "color": "O",
+          "action": "A5"
+        },
+        {
+          "color": "X",
+          "action": "B6"
+        },
+        {
+          "color": "O",
+          "action": "C6"
+        },
+        {
+          "color": "X",
+          "action": "B7"
+        },
+        {
+          "color": "O",
+          "action": "A8"
+        },
+        {
+          "color": "X",
+          "action": "B8"
+        },
+        {
+          "color": "O",
+          "action": "C8"
+        },
+        {
+          "color": "X",
+          "action": "C7"
+        },
+        {
+          "color": "O",
+          "action": "A4"
+        },
+        {
+          "color": "X",
+          "action": "D1"
+        },
+        {
+          "color": "O",
+          "action": "E1"
+        },
+        {
+          "color": "X",
+          "action": "C2"
+        },
+        {
+          "color": "O",
+          "action": "D8"
+        },
+        {
+          "color": "X",
+          "action": "G2"
+        },
+        {
+          "color": "O",
+          "action": "H1"
+        },
+        {
+          "color": "X",
+          "action": "G4"
+        },
+        {
+          "color": "O",
+          "action": "H5"
+        },
+        {
+          "color": "X",
+          "action": "G5"
+        },
+        {
+          "color": "O",
+          "action": "H6"
+        },
+        {
+          "color": "X",
+          "action": "G6"
+        },
+        {
+          "color": "O",
+          "action": "H4"
+        },
+        {
+          "color": "X",
+          "action": "H2"
+        },
+        {
+          "color": "O",
+          "action": "F7"
+        },
+        {
+          "color": "X",
+          "action": "G8"
+        },
+        {
+          "color": "O",
+          "action": "F8"
+        },
+        {
+          "color": "X",
+          "action": "E8"
+        },
+        {
+          "color": "O",
+          "action": "H8"
+        },
+        {
+          "color": "X",
+          "action": "G7"
+        },
+        {
+          "color": "O",
+          "action": "D7"
+        },
+        {
+          "color": "X",
+          "action": "H7"
+        },
+        {
+          "color": "O",
+          "action": "G1"
+        },
+        {
+          "color": "X",
+          "action": "E7"
+        },
+        {
+          "color": "O",
+          "action": "A2"
+        },
+        {
+          "color": "X",
+          "action": "B1"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": "A7"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "random",
+      "iterations": 16,
+      "seed": 101,
+      "ai_color": "O",
+      "outcome": "win",
+      "black": 23,
+      "white": 41,
+      "ai_disc_margin": 18,
+      "moves": 60,
+      "passes": 4,
+      "ai_total_seconds": 1.9835584989778,
+      "ai_moves": 31,
+      "max_move_seconds": 0.1329332909954246,
+      "total_iterations": 496,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "XXXOOOOX",
+        "XOXOOOOO",
+        "XOXOOXOO",
+        "XOXOOOXO",
+        "XOXOOOXO",
+        "XOXOXXOO",
+        "XOOXOOOO",
+        "XOOOOOOX"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "D6"
+        },
+        {
+          "color": "X",
+          "action": "C6"
+        },
+        {
+          "color": "O",
+          "action": "B6"
+        },
+        {
+          "color": "X",
+          "action": "C3"
+        },
+        {
+          "color": "O",
+          "action": "D3"
+        },
+        {
+          "color": "X",
+          "action": "C5"
+        },
+        {
+          "color": "O",
+          "action": "F3"
+        },
+        {
+          "color": "X",
+          "action": "E3"
+        },
+        {
+          "color": "O",
+          "action": "G5"
+        },
+        {
+          "color": "X",
+          "action": "F6"
+        },
+        {
+          "color": "O",
+          "action": "B4"
+        },
+        {
+          "color": "X",
+          "action": "F4"
+        },
+        {
+          "color": "O",
+          "action": "F7"
+        },
+        {
+          "color": "X",
+          "action": "H6"
+        },
+        {
+          "color": "O",
+          "action": "C2"
+        },
+        {
+          "color": "X",
+          "action": "F8"
+        },
+        {
+          "color": "O",
+          "action": "E2"
+        },
+        {
+          "color": "X",
+          "action": "C1"
+        },
+        {
+          "color": "O",
+          "action": "H5"
+        },
+        {
+          "color": "X",
+          "action": "H4"
+        },
+        {
+          "color": "O",
+          "action": "B1"
+        },
+        {
+          "color": "X",
+          "action": "A1"
+        },
+        {
+          "color": "O",
+          "action": "B3"
+        },
+        {
+          "color": "X",
+          "action": "C4"
+        },
+        {
+          "color": "O",
+          "action": "G3"
+        },
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "E7"
+        },
+        {
+          "color": "X",
+          "action": "F1"
+        },
+        {
+          "color": "O",
+          "action": "G6"
+        },
+        {
+          "color": "X",
+          "action": "H3"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "A6"
+        },
+        {
+          "color": "O",
+          "action": "G2"
+        },
+        {
+          "color": "X",
+          "action": "H1"
+        },
+        {
+          "color": "O",
+          "action": "H2"
+        },
+        {
+          "color": "X",
+          "action": "A3"
+        },
+        {
+          "color": "O",
+          "action": "E1"
+        },
+        {
+          "color": "X",
+          "action": "E8"
+        },
+        {
+          "color": "O",
+          "action": "G7"
+        },
+        {
+          "color": "X",
+          "action": "H8"
+        },
+        {
+          "color": "O",
+          "action": "D7"
+        },
+        {
+          "color": "X",
+          "action": "D8"
+        },
+        {
+          "color": "O",
+          "action": "A2"
+        },
+        {
+          "color": "X",
+          "action": "F2"
+        },
+        {
+          "color": "O",
+          "action": "D2"
+        },
+        {
+          "color": "X",
+          "action": "G4"
+        },
+        {
+          "color": "O",
+          "action": "A7"
+        },
+        {
+          "color": "X",
+          "action": "A8"
+        },
+        {
+          "color": "O",
+          "action": "B2"
+        },
+        {
+          "color": "X",
+          "action": "B5"
+        },
+        {
+          "color": "O",
+          "action": "G8"
+        },
+        {
+          "color": "X",
+          "action": "B7"
+        },
+        {
+          "color": "O",
+          "action": "A4"
+        },
+        {
+          "color": "X",
+          "action": "A5"
+        },
+        {
+          "color": "O",
+          "action": "C7"
+        },
+        {
+          "color": "X",
+          "action": "C8"
+        },
+        {
+          "color": "O",
+          "action": "B8"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": "G1"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": "H7"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "random",
+      "iterations": 16,
+      "seed": 102,
+      "ai_color": "X",
+      "outcome": "win",
+      "black": 33,
+      "white": 31,
+      "ai_disc_margin": 2,
+      "moves": 60,
+      "passes": 4,
+      "ai_total_seconds": 2.0897097090200987,
+      "ai_moves": 31,
+      "max_move_seconds": 0.13950862499768846,
+      "total_iterations": 496,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "XOOOOOXO",
+        "XXXXXXXX",
+        "XOXOXXXX",
+        "XOOXOXOX",
+        "XOOXXOOX",
+        "XOOXOXOX",
+        "XOXOOOXX",
+        "OOOOOOOX"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "C4"
+        },
+        {
+          "color": "O",
+          "action": "C3"
+        },
+        {
+          "color": "X",
+          "action": "D3"
+        },
+        {
+          "color": "O",
+          "action": "E3"
+        },
+        {
+          "color": "X",
+          "action": "F6"
+        },
+        {
+          "color": "O",
+          "action": "C6"
+        },
+        {
+          "color": "X",
+          "action": "D2"
+        },
+        {
+          "color": "O",
+          "action": "E6"
+        },
+        {
+          "color": "X",
+          "action": "B4"
+        },
+        {
+          "color": "O",
+          "action": "C5"
+        },
+        {
+          "color": "X",
+          "action": "D6"
+        },
+        {
+          "color": "O",
+          "action": "C1"
+        },
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "F3"
+        },
+        {
+          "color": "X",
+          "action": "F2"
+        },
+        {
+          "color": "O",
+          "action": "F4"
+        },
+        {
+          "color": "X",
+          "action": "E1"
+        },
+        {
+          "color": "O",
+          "action": "F1"
+        },
+        {
+          "color": "X",
+          "action": "G4"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "G2"
+        },
+        {
+          "color": "O",
+          "action": "H1"
+        },
+        {
+          "color": "X",
+          "action": "E2"
+        },
+        {
+          "color": "O",
+          "action": "H5"
+        },
+        {
+          "color": "X",
+          "action": "H4"
+        },
+        {
+          "color": "O",
+          "action": "H3"
+        },
+        {
+          "color": "X",
+          "action": "B6"
+        },
+        {
+          "color": "O",
+          "action": "A5"
+        },
+        {
+          "color": "X",
+          "action": "C2"
+        },
+        {
+          "color": "O",
+          "action": "B3"
+        },
+        {
+          "color": "X",
+          "action": "B2"
+        },
+        {
+          "color": "O",
+          "action": "A3"
+        },
+        {
+          "color": "X",
+          "action": "G3"
+        },
+        {
+          "color": "O",
+          "action": "C7"
+        },
+        {
+          "color": "X",
+          "action": "A4"
+        },
+        {
+          "color": "O",
+          "action": "G6"
+        },
+        {
+          "color": "X",
+          "action": "A1"
+        },
+        {
+          "color": "O",
+          "action": "G5"
+        },
+        {
+          "color": "X",
+          "action": "E7"
+        },
+        {
+          "color": "O",
+          "action": "F8"
+        },
+        {
+          "color": "X",
+          "action": "G1"
+        },
+        {
+          "color": "O",
+          "action": "F7"
+        },
+        {
+          "color": "X",
+          "action": "B5"
+        },
+        {
+          "color": "O",
+          "action": "A6"
+        },
+        {
+          "color": "X",
+          "action": "H6"
+        },
+        {
+          "color": "O",
+          "action": "H7"
+        },
+        {
+          "color": "X",
+          "action": "G7"
+        },
+        {
+          "color": "O",
+          "action": "G8"
+        },
+        {
+          "color": "X",
+          "action": "H2"
+        },
+        {
+          "color": "O",
+          "action": "B1"
+        },
+        {
+          "color": "X",
+          "action": "B7"
+        },
+        {
+          "color": "O",
+          "action": "A8"
+        },
+        {
+          "color": "X",
+          "action": "A2"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": "A7"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": "D7"
+        },
+        {
+          "color": "O",
+          "action": "C8"
+        },
+        {
+          "color": "X",
+          "action": "D8"
+        },
+        {
+          "color": "O",
+          "action": "E8"
+        },
+        {
+          "color": "X",
+          "action": "H8"
+        },
+        {
+          "color": "O",
+          "action": "B8"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "random",
+      "iterations": 16,
+      "seed": 102,
+      "ai_color": "O",
+      "outcome": "loss",
+      "black": 51,
+      "white": 13,
+      "ai_disc_margin": -38,
+      "moves": 60,
+      "passes": 3,
+      "ai_total_seconds": 1.965652459053672,
+      "ai_moves": 29,
+      "max_move_seconds": 0.13595645800523926,
+      "total_iterations": 464,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "XXXXXXXX",
+        "XXOOOXOX",
+        "XXXXXOOX",
+        "XXXXXXOX",
+        "XXXXXXOX",
+        "XXXXXXOX",
+        "XXXXXXOX",
+        "XOXXXOOX"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "F6"
+        },
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "D6"
+        },
+        {
+          "color": "X",
+          "action": "C6"
+        },
+        {
+          "color": "O",
+          "action": "G4"
+        },
+        {
+          "color": "X",
+          "action": "C3"
+        },
+        {
+          "color": "O",
+          "action": "C5"
+        },
+        {
+          "color": "X",
+          "action": "C4"
+        },
+        {
+          "color": "O",
+          "action": "B3"
+        },
+        {
+          "color": "X",
+          "action": "A3"
+        },
+        {
+          "color": "O",
+          "action": "A2"
+        },
+        {
+          "color": "X",
+          "action": "A1"
+        },
+        {
+          "color": "O",
+          "action": "B7"
+        },
+        {
+          "color": "X",
+          "action": "A8"
+        },
+        {
+          "color": "O",
+          "action": "B2"
+        },
+        {
+          "color": "X",
+          "action": "E3"
+        },
+        {
+          "color": "O",
+          "action": "C7"
+        },
+        {
+          "color": "X",
+          "action": "D3"
+        },
+        {
+          "color": "O",
+          "action": "B4"
+        },
+        {
+          "color": "X",
+          "action": "C1"
+        },
+        {
+          "color": "O",
+          "action": "B1"
+        },
+        {
+          "color": "X",
+          "action": "C8"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "F4"
+        },
+        {
+          "color": "O",
+          "action": "D2"
+        },
+        {
+          "color": "X",
+          "action": "H4"
+        },
+        {
+          "color": "O",
+          "action": "F3"
+        },
+        {
+          "color": "X",
+          "action": "A4"
+        },
+        {
+          "color": "O",
+          "action": "H3"
+        },
+        {
+          "color": "X",
+          "action": "E1"
+        },
+        {
+          "color": "O",
+          "action": "B5"
+        },
+        {
+          "color": "X",
+          "action": "A5"
+        },
+        {
+          "color": "O",
+          "action": "B8"
+        },
+        {
+          "color": "X",
+          "action": "B6"
+        },
+        {
+          "color": "O",
+          "action": "C2"
+        },
+        {
+          "color": "X",
+          "action": "D8"
+        },
+        {
+          "color": "O",
+          "action": "A7"
+        },
+        {
+          "color": "X",
+          "action": "A6"
+        },
+        {
+          "color": "O",
+          "action": "H5"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "F8"
+        },
+        {
+          "color": "X",
+          "action": "G6"
+        },
+        {
+          "color": "O",
+          "action": "H7"
+        },
+        {
+          "color": "X",
+          "action": "H6"
+        },
+        {
+          "color": "O",
+          "action": "G7"
+        },
+        {
+          "color": "X",
+          "action": "H8"
+        },
+        {
+          "color": "O",
+          "action": "E2"
+        },
+        {
+          "color": "X",
+          "action": "F1"
+        },
+        {
+          "color": "O",
+          "action": "F2"
+        },
+        {
+          "color": "X",
+          "action": "E8"
+        },
+        {
+          "color": "O",
+          "action": "D7"
+        },
+        {
+          "color": "X",
+          "action": "G3"
+        },
+        {
+          "color": "O",
+          "action": "H2"
+        },
+        {
+          "color": "X",
+          "action": "H1"
+        },
+        {
+          "color": "O",
+          "action": "G2"
+        },
+        {
+          "color": "X",
+          "action": "E7"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": "G5"
+        },
+        {
+          "color": "O",
+          "action": "G8"
+        },
+        {
+          "color": "X",
+          "action": "G1"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "random",
+      "iterations": 16,
+      "seed": 103,
+      "ai_color": "X",
+      "outcome": "loss",
+      "black": 0,
+      "white": 36,
+      "ai_disc_margin": -36,
+      "moves": 32,
+      "passes": 2,
+      "ai_total_seconds": 1.6020847959734965,
+      "ai_moves": 16,
+      "max_move_seconds": 0.13338408400886692,
+      "total_iterations": 256,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "O.O....O",
+        ".OO...O.",
+        "OOOOOOOO",
+        "..OOOOOO",
+        "..OOOOO.",
+        "OOOOOO.O",
+        ".O...O..",
+        "O....O.."
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "F6"
+        },
+        {
+          "color": "X",
+          "action": "D3"
+        },
+        {
+          "color": "O",
+          "action": "C3"
+        },
+        {
+          "color": "X",
+          "action": "C4"
+        },
+        {
+          "color": "O",
+          "action": "C5"
+        },
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "F3"
+        },
+        {
+          "color": "X",
+          "action": "D6"
+        },
+        {
+          "color": "O",
+          "action": "C6"
+        },
+        {
+          "color": "X",
+          "action": "E3"
+        },
+        {
+          "color": "O",
+          "action": "F4"
+        },
+        {
+          "color": "X",
+          "action": "B6"
+        },
+        {
+          "color": "O",
+          "action": "A6"
+        },
+        {
+          "color": "X",
+          "action": "G3"
+        },
+        {
+          "color": "O",
+          "action": "H3"
+        },
+        {
+          "color": "X",
+          "action": "G4"
+        },
+        {
+          "color": "O",
+          "action": "H4"
+        },
+        {
+          "color": "X",
+          "action": "G5"
+        },
+        {
+          "color": "O",
+          "action": "H6"
+        },
+        {
+          "color": "X",
+          "action": "B2"
+        },
+        {
+          "color": "O",
+          "action": "A1"
+        },
+        {
+          "color": "X",
+          "action": "B7"
+        },
+        {
+          "color": "O",
+          "action": "A8"
+        },
+        {
+          "color": "X",
+          "action": "C2"
+        },
+        {
+          "color": "O",
+          "action": "C1"
+        },
+        {
+          "color": "X",
+          "action": "G2"
+        },
+        {
+          "color": "O",
+          "action": "H1"
+        },
+        {
+          "color": "X",
+          "action": "B3"
+        },
+        {
+          "color": "O",
+          "action": "A3"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "F8"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "random",
+      "iterations": 16,
+      "seed": 103,
+      "ai_color": "O",
+      "outcome": "win",
+      "black": 25,
+      "white": 39,
+      "ai_disc_margin": 14,
+      "moves": 60,
+      "passes": 2,
+      "ai_total_seconds": 1.9424425799661549,
+      "ai_moves": 30,
+      "max_move_seconds": 0.13566891699156258,
+      "total_iterations": 480,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "XOOOOOOX",
+        "OXXXXOOX",
+        "OOXXOXOX",
+        "OOOXXOOX",
+        "OOXXOOOX",
+        "OOXXOXOX",
+        "OOOXXOOO",
+        "XOOOOOOX"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "D3"
+        },
+        {
+          "color": "O",
+          "action": "E3"
+        },
+        {
+          "color": "X",
+          "action": "F3"
+        },
+        {
+          "color": "O",
+          "action": "E2"
+        },
+        {
+          "color": "X",
+          "action": "F6"
+        },
+        {
+          "color": "O",
+          "action": "G3"
+        },
+        {
+          "color": "X",
+          "action": "F4"
+        },
+        {
+          "color": "O",
+          "action": "F5"
+        },
+        {
+          "color": "X",
+          "action": "H3"
+        },
+        {
+          "color": "O",
+          "action": "C4"
+        },
+        {
+          "color": "X",
+          "action": "C3"
+        },
+        {
+          "color": "O",
+          "action": "C2"
+        },
+        {
+          "color": "X",
+          "action": "D1"
+        },
+        {
+          "color": "O",
+          "action": "D2"
+        },
+        {
+          "color": "X",
+          "action": "F2"
+        },
+        {
+          "color": "O",
+          "action": "C6"
+        },
+        {
+          "color": "X",
+          "action": "C5"
+        },
+        {
+          "color": "O",
+          "action": "B5"
+        },
+        {
+          "color": "X",
+          "action": "D6"
+        },
+        {
+          "color": "O",
+          "action": "F1"
+        },
+        {
+          "color": "X",
+          "action": "C1"
+        },
+        {
+          "color": "O",
+          "action": "H2"
+        },
+        {
+          "color": "X",
+          "action": "H1"
+        },
+        {
+          "color": "O",
+          "action": "E1"
+        },
+        {
+          "color": "X",
+          "action": "A5"
+        },
+        {
+          "color": "O",
+          "action": "B1"
+        },
+        {
+          "color": "X",
+          "action": "B6"
+        },
+        {
+          "color": "O",
+          "action": "E6"
+        },
+        {
+          "color": "X",
+          "action": "B3"
+        },
+        {
+          "color": "O",
+          "action": "A6"
+        },
+        {
+          "color": "X",
+          "action": "G6"
+        },
+        {
+          "color": "O",
+          "action": "G4"
+        },
+        {
+          "color": "X",
+          "action": "H4"
+        },
+        {
+          "color": "O",
+          "action": "G7"
+        },
+        {
+          "color": "X",
+          "action": "H8"
+        },
+        {
+          "color": "O",
+          "action": "H5"
+        },
+        {
+          "color": "X",
+          "action": "H6"
+        },
+        {
+          "color": "O",
+          "action": "A4"
+        },
+        {
+          "color": "X",
+          "action": "A3"
+        },
+        {
+          "color": "O",
+          "action": "G5"
+        },
+        {
+          "color": "X",
+          "action": "C7"
+        },
+        {
+          "color": "O",
+          "action": "B4"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "F8"
+        },
+        {
+          "color": "X",
+          "action": "E8"
+        },
+        {
+          "color": "O",
+          "action": "H7"
+        },
+        {
+          "color": "X",
+          "action": "E7"
+        },
+        {
+          "color": "O",
+          "action": "B7"
+        },
+        {
+          "color": "X",
+          "action": "B2"
+        },
+        {
+          "color": "O",
+          "action": "A2"
+        },
+        {
+          "color": "X",
+          "action": "A1"
+        },
+        {
+          "color": "O",
+          "action": "B8"
+        },
+        {
+          "color": "X",
+          "action": "C8"
+        },
+        {
+          "color": "O",
+          "action": "D8"
+        },
+        {
+          "color": "X",
+          "action": "A8"
+        },
+        {
+          "color": "O",
+          "action": "A7"
+        },
+        {
+          "color": "X",
+          "action": "D7"
+        },
+        {
+          "color": "O",
+          "action": "G8"
+        },
+        {
+          "color": "X",
+          "action": "G2"
+        },
+        {
+          "color": "O",
+          "action": "G1"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "random",
+      "iterations": 16,
+      "seed": 104,
+      "ai_color": "X",
+      "outcome": "win",
+      "black": 36,
+      "white": 28,
+      "ai_disc_margin": 8,
+      "moves": 60,
+      "passes": 2,
+      "ai_total_seconds": 2.115020875033224,
+      "ai_moves": 30,
+      "max_move_seconds": 0.1392962089885259,
+      "total_iterations": 480,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "OXXXOOOO",
+        "XXXXXOOX",
+        "XXOXXOOX",
+        "XXXXOXXX",
+        "XOOXXXOX",
+        "XOOOXOXX",
+        "XOOXOXXX",
+        "OOOOOOXO"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "D3"
+        },
+        {
+          "color": "O",
+          "action": "C3"
+        },
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "F6"
+        },
+        {
+          "color": "X",
+          "action": "C4"
+        },
+        {
+          "color": "O",
+          "action": "E3"
+        },
+        {
+          "color": "X",
+          "action": "F4"
+        },
+        {
+          "color": "O",
+          "action": "F5"
+        },
+        {
+          "color": "X",
+          "action": "C2"
+        },
+        {
+          "color": "O",
+          "action": "F3"
+        },
+        {
+          "color": "X",
+          "action": "G6"
+        },
+        {
+          "color": "O",
+          "action": "C6"
+        },
+        {
+          "color": "X",
+          "action": "G4"
+        },
+        {
+          "color": "O",
+          "action": "C5"
+        },
+        {
+          "color": "X",
+          "action": "F2"
+        },
+        {
+          "color": "O",
+          "action": "C1"
+        },
+        {
+          "color": "X",
+          "action": "B7"
+        },
+        {
+          "color": "O",
+          "action": "D6"
+        },
+        {
+          "color": "X",
+          "action": "D2"
+        },
+        {
+          "color": "O",
+          "action": "A8"
+        },
+        {
+          "color": "X",
+          "action": "B2"
+        },
+        {
+          "color": "O",
+          "action": "H6"
+        },
+        {
+          "color": "X",
+          "action": "B6"
+        },
+        {
+          "color": "O",
+          "action": "A1"
+        },
+        {
+          "color": "X",
+          "action": "B3"
+        },
+        {
+          "color": "O",
+          "action": "F1"
+        },
+        {
+          "color": "X",
+          "action": "G3"
+        },
+        {
+          "color": "O",
+          "action": "A6"
+        },
+        {
+          "color": "X",
+          "action": "G7"
+        },
+        {
+          "color": "O",
+          "action": "H8"
+        },
+        {
+          "color": "X",
+          "action": "G1"
+        },
+        {
+          "color": "O",
+          "action": "H1"
+        },
+        {
+          "color": "X",
+          "action": "B1"
+        },
+        {
+          "color": "O",
+          "action": "H3"
+        },
+        {
+          "color": "X",
+          "action": "B4"
+        },
+        {
+          "color": "O",
+          "action": "A3"
+        },
+        {
+          "color": "X",
+          "action": "C7"
+        },
+        {
+          "color": "O",
+          "action": "C8"
+        },
+        {
+          "color": "X",
+          "action": "G5"
+        },
+        {
+          "color": "O",
+          "action": "E1"
+        },
+        {
+          "color": "X",
+          "action": "A7"
+        },
+        {
+          "color": "O",
+          "action": "A5"
+        },
+        {
+          "color": "X",
+          "action": "A4"
+        },
+        {
+          "color": "O",
+          "action": "H5"
+        },
+        {
+          "color": "X",
+          "action": "D7"
+        },
+        {
+          "color": "O",
+          "action": "E8"
+        },
+        {
+          "color": "X",
+          "action": "A2"
+        },
+        {
+          "color": "O",
+          "action": "D8"
+        },
+        {
+          "color": "X",
+          "action": "H2"
+        },
+        {
+          "color": "O",
+          "action": "H4"
+        },
+        {
+          "color": "X",
+          "action": "D1"
+        },
+        {
+          "color": "O",
+          "action": "B5"
+        },
+        {
+          "color": "X",
+          "action": "E7"
+        },
+        {
+          "color": "O",
+          "action": "F8"
+        },
+        {
+          "color": "X",
+          "action": "H7"
+        },
+        {
+          "color": "O",
+          "action": "F7"
+        },
+        {
+          "color": "X",
+          "action": "E2"
+        },
+        {
+          "color": "O",
+          "action": "G2"
+        },
+        {
+          "color": "X",
+          "action": "G8"
+        },
+        {
+          "color": "O",
+          "action": "B8"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "random",
+      "iterations": 16,
+      "seed": 104,
+      "ai_color": "O",
+      "outcome": "win",
+      "black": 31,
+      "white": 33,
+      "ai_disc_margin": 2,
+      "moves": 60,
+      "passes": 2,
+      "ai_total_seconds": 1.973781581997173,
+      "ai_moves": 30,
+      "max_move_seconds": 0.13303566600370687,
+      "total_iterations": 480,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "XOOOOOOX",
+        "XXOOOOOO",
+        "XXXOOOXO",
+        "XXOOOXOO",
+        "XXOXXOXO",
+        "XOXXXOXO",
+        "OOOOOXXO",
+        "XXXXXXXX"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "F6"
+        },
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "F4"
+        },
+        {
+          "color": "X",
+          "action": "F3"
+        },
+        {
+          "color": "O",
+          "action": "D6"
+        },
+        {
+          "color": "X",
+          "action": "C6"
+        },
+        {
+          "color": "O",
+          "action": "B6"
+        },
+        {
+          "color": "X",
+          "action": "C4"
+        },
+        {
+          "color": "O",
+          "action": "C5"
+        },
+        {
+          "color": "X",
+          "action": "G6"
+        },
+        {
+          "color": "O",
+          "action": "F2"
+        },
+        {
+          "color": "X",
+          "action": "F1"
+        },
+        {
+          "color": "O",
+          "action": "G3"
+        },
+        {
+          "color": "X",
+          "action": "A6"
+        },
+        {
+          "color": "O",
+          "action": "E3"
+        },
+        {
+          "color": "X",
+          "action": "C3"
+        },
+        {
+          "color": "O",
+          "action": "D3"
+        },
+        {
+          "color": "X",
+          "action": "H3"
+        },
+        {
+          "color": "O",
+          "action": "B3"
+        },
+        {
+          "color": "X",
+          "action": "A3"
+        },
+        {
+          "color": "O",
+          "action": "G2"
+        },
+        {
+          "color": "X",
+          "action": "H1"
+        },
+        {
+          "color": "O",
+          "action": "E7"
+        },
+        {
+          "color": "X",
+          "action": "E8"
+        },
+        {
+          "color": "O",
+          "action": "A2"
+        },
+        {
+          "color": "X",
+          "action": "A1"
+        },
+        {
+          "color": "O",
+          "action": "C2"
+        },
+        {
+          "color": "X",
+          "action": "C1"
+        },
+        {
+          "color": "O",
+          "action": "F7"
+        },
+        {
+          "color": "X",
+          "action": "F8"
+        },
+        {
+          "color": "O",
+          "action": "B2"
+        },
+        {
+          "color": "X",
+          "action": "A4"
+        },
+        {
+          "color": "O",
+          "action": "G1"
+        },
+        {
+          "color": "X",
+          "action": "E1"
+        },
+        {
+          "color": "O",
+          "action": "G5"
+        },
+        {
+          "color": "X",
+          "action": "H5"
+        },
+        {
+          "color": "O",
+          "action": "H6"
+        },
+        {
+          "color": "X",
+          "action": "H4"
+        },
+        {
+          "color": "O",
+          "action": "G7"
+        },
+        {
+          "color": "X",
+          "action": "H8"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "C7"
+        },
+        {
+          "color": "O",
+          "action": "H2"
+        },
+        {
+          "color": "X",
+          "action": "D7"
+        },
+        {
+          "color": "O",
+          "action": "D8"
+        },
+        {
+          "color": "X",
+          "action": "C8"
+        },
+        {
+          "color": "O",
+          "action": "B4"
+        },
+        {
+          "color": "X",
+          "action": "A5"
+        },
+        {
+          "color": "O",
+          "action": "D2"
+        },
+        {
+          "color": "X",
+          "action": "G4"
+        },
+        {
+          "color": "O",
+          "action": "B7"
+        },
+        {
+          "color": "X",
+          "action": "A8"
+        },
+        {
+          "color": "O",
+          "action": "E2"
+        },
+        {
+          "color": "X",
+          "action": "B5"
+        },
+        {
+          "color": "O",
+          "action": "B1"
+        },
+        {
+          "color": "X",
+          "action": "B8"
+        },
+        {
+          "color": "O",
+          "action": "H7"
+        },
+        {
+          "color": "X",
+          "action": "G8"
+        },
+        {
+          "color": "O",
+          "action": "A7"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "random",
+      "iterations": 64,
+      "seed": 101,
+      "ai_color": "X",
+      "outcome": "win",
+      "black": 44,
+      "white": 20,
+      "ai_disc_margin": 24,
+      "moves": 60,
+      "passes": 3,
+      "ai_total_seconds": 8.069772873015609,
+      "ai_moves": 31,
+      "max_move_seconds": 0.5323529999877792,
+      "total_iterations": 1984,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "OOOOXXXO",
+        "XXXXXXXX",
+        "XXXXXXOX",
+        "XXXOXOOX",
+        "XXXXXOXX",
+        "XOOXXXOX",
+        "XXXXXXXX",
+        "OOOOOOXO"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "D3"
+        },
+        {
+          "color": "O",
+          "action": "C3"
+        },
+        {
+          "color": "X",
+          "action": "C4"
+        },
+        {
+          "color": "O",
+          "action": "E3"
+        },
+        {
+          "color": "X",
+          "action": "F4"
+        },
+        {
+          "color": "O",
+          "action": "D6"
+        },
+        {
+          "color": "X",
+          "action": "C7"
+        },
+        {
+          "color": "O",
+          "action": "F6"
+        },
+        {
+          "color": "X",
+          "action": "C6"
+        },
+        {
+          "color": "O",
+          "action": "F5"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "C5"
+        },
+        {
+          "color": "X",
+          "action": "D2"
+        },
+        {
+          "color": "O",
+          "action": "F3"
+        },
+        {
+          "color": "X",
+          "action": "F2"
+        },
+        {
+          "color": "O",
+          "action": "E6"
+        },
+        {
+          "color": "X",
+          "action": "B4"
+        },
+        {
+          "color": "O",
+          "action": "A4"
+        },
+        {
+          "color": "X",
+          "action": "A5"
+        },
+        {
+          "color": "O",
+          "action": "C8"
+        },
+        {
+          "color": "X",
+          "action": "D7"
+        },
+        {
+          "color": "O",
+          "action": "A6"
+        },
+        {
+          "color": "X",
+          "action": "C2"
+        },
+        {
+          "color": "O",
+          "action": "A3"
+        },
+        {
+          "color": "X",
+          "action": "B8"
+        },
+        {
+          "color": "O",
+          "action": "A8"
+        },
+        {
+          "color": "X",
+          "action": "B3"
+        },
+        {
+          "color": "O",
+          "action": "C1"
+        },
+        {
+          "color": "X",
+          "action": "B2"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "B1"
+        },
+        {
+          "color": "O",
+          "action": "A1"
+        },
+        {
+          "color": "X",
+          "action": "B7"
+        },
+        {
+          "color": "O",
+          "action": "D8"
+        },
+        {
+          "color": "X",
+          "action": "A2"
+        },
+        {
+          "color": "O",
+          "action": "G6"
+        },
+        {
+          "color": "X",
+          "action": "H5"
+        },
+        {
+          "color": "O",
+          "action": "F8"
+        },
+        {
+          "color": "X",
+          "action": "A7"
+        },
+        {
+          "color": "O",
+          "action": "F1"
+        },
+        {
+          "color": "X",
+          "action": "G2"
+        },
+        {
+          "color": "O",
+          "action": "H1"
+        },
+        {
+          "color": "X",
+          "action": "G7"
+        },
+        {
+          "color": "O",
+          "action": "H8"
+        },
+        {
+          "color": "X",
+          "action": "E1"
+        },
+        {
+          "color": "O",
+          "action": "H6"
+        },
+        {
+          "color": "X",
+          "action": "G8"
+        },
+        {
+          "color": "O",
+          "action": "H4"
+        },
+        {
+          "color": "X",
+          "action": "H7"
+        },
+        {
+          "color": "O",
+          "action": "E8"
+        },
+        {
+          "color": "X",
+          "action": "G4"
+        },
+        {
+          "color": "O",
+          "action": "H3"
+        },
+        {
+          "color": "X",
+          "action": "H2"
+        },
+        {
+          "color": "O",
+          "action": "G3"
+        },
+        {
+          "color": "X",
+          "action": "E2"
+        },
+        {
+          "color": "O",
+          "action": "B6"
+        },
+        {
+          "color": "X",
+          "action": "G1"
+        },
+        {
+          "color": "O",
+          "action": "G5"
+        },
+        {
+          "color": "X",
+          "action": "B5"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": "E7"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "random",
+      "iterations": 64,
+      "seed": 101,
+      "ai_color": "O",
+      "outcome": "win",
+      "black": 23,
+      "white": 41,
+      "ai_disc_margin": 18,
+      "moves": 60,
+      "passes": 2,
+      "ai_total_seconds": 7.868044169008499,
+      "ai_moves": 30,
+      "max_move_seconds": 0.532609792004223,
+      "total_iterations": 1920,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "XOOOXXXX",
+        "XOOOOOOO",
+        "XOOOOOOO",
+        "XOXXOOOO",
+        "XXXOOOXO",
+        "XOXOXXOO",
+        "XOOXXOOO",
+        "XOOOOOOX"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "D6"
+        },
+        {
+          "color": "X",
+          "action": "C6"
+        },
+        {
+          "color": "O",
+          "action": "B6"
+        },
+        {
+          "color": "X",
+          "action": "C3"
+        },
+        {
+          "color": "O",
+          "action": "D3"
+        },
+        {
+          "color": "X",
+          "action": "C5"
+        },
+        {
+          "color": "O",
+          "action": "C4"
+        },
+        {
+          "color": "X",
+          "action": "E3"
+        },
+        {
+          "color": "O",
+          "action": "C2"
+        },
+        {
+          "color": "X",
+          "action": "B3"
+        },
+        {
+          "color": "O",
+          "action": "F2"
+        },
+        {
+          "color": "X",
+          "action": "F3"
+        },
+        {
+          "color": "O",
+          "action": "G5"
+        },
+        {
+          "color": "X",
+          "action": "F6"
+        },
+        {
+          "color": "O",
+          "action": "E7"
+        },
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "D7"
+        },
+        {
+          "color": "X",
+          "action": "F1"
+        },
+        {
+          "color": "O",
+          "action": "B2"
+        },
+        {
+          "color": "X",
+          "action": "C1"
+        },
+        {
+          "color": "O",
+          "action": "F4"
+        },
+        {
+          "color": "X",
+          "action": "A1"
+        },
+        {
+          "color": "O",
+          "action": "E2"
+        },
+        {
+          "color": "X",
+          "action": "D8"
+        },
+        {
+          "color": "O",
+          "action": "G3"
+        },
+        {
+          "color": "X",
+          "action": "H3"
+        },
+        {
+          "color": "O",
+          "action": "B5"
+        },
+        {
+          "color": "X",
+          "action": "A6"
+        },
+        {
+          "color": "O",
+          "action": "D2"
+        },
+        {
+          "color": "X",
+          "action": "F8"
+        },
+        {
+          "color": "O",
+          "action": "B1"
+        },
+        {
+          "color": "X",
+          "action": "H6"
+        },
+        {
+          "color": "O",
+          "action": "G1"
+        },
+        {
+          "color": "X",
+          "action": "H1"
+        },
+        {
+          "color": "O",
+          "action": "G4"
+        },
+        {
+          "color": "X",
+          "action": "E1"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "H4"
+        },
+        {
+          "color": "O",
+          "action": "A7"
+        },
+        {
+          "color": "X",
+          "action": "A8"
+        },
+        {
+          "color": "O",
+          "action": "C7"
+        },
+        {
+          "color": "X",
+          "action": "C8"
+        },
+        {
+          "color": "O",
+          "action": "H2"
+        },
+        {
+          "color": "X",
+          "action": "A5"
+        },
+        {
+          "color": "O",
+          "action": "A2"
+        },
+        {
+          "color": "X",
+          "action": "A3"
+        },
+        {
+          "color": "O",
+          "action": "G2"
+        },
+        {
+          "color": "X",
+          "action": "G6"
+        },
+        {
+          "color": "O",
+          "action": "G7"
+        },
+        {
+          "color": "X",
+          "action": "H8"
+        },
+        {
+          "color": "O",
+          "action": "B4"
+        },
+        {
+          "color": "X",
+          "action": "H5"
+        },
+        {
+          "color": "O",
+          "action": "B8"
+        },
+        {
+          "color": "X",
+          "action": "A4"
+        },
+        {
+          "color": "O",
+          "action": "B7"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "H7"
+        },
+        {
+          "color": "X",
+          "action": "E8"
+        },
+        {
+          "color": "O",
+          "action": "G8"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "random",
+      "iterations": 64,
+      "seed": 102,
+      "ai_color": "X",
+      "outcome": "win",
+      "black": 37,
+      "white": 27,
+      "ai_disc_margin": 10,
+      "moves": 60,
+      "passes": 2,
+      "ai_total_seconds": 8.246197954984382,
+      "ai_moves": 30,
+      "max_move_seconds": 0.6039951669954462,
+      "total_iterations": 1920,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "OOOOOOXO",
+        "OOOOOXXO",
+        "OXOOXOXO",
+        "OOXXOXXX",
+        "OXXXXOXX",
+        "OXXXXXXX",
+        "OXXXXXXX",
+        "OXXXXXXO"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "C4"
+        },
+        {
+          "color": "O",
+          "action": "C3"
+        },
+        {
+          "color": "X",
+          "action": "C2"
+        },
+        {
+          "color": "O",
+          "action": "D6"
+        },
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "F6"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "E3"
+        },
+        {
+          "color": "X",
+          "action": "G6"
+        },
+        {
+          "color": "O",
+          "action": "C6"
+        },
+        {
+          "color": "X",
+          "action": "B6"
+        },
+        {
+          "color": "O",
+          "action": "C7"
+        },
+        {
+          "color": "X",
+          "action": "D8"
+        },
+        {
+          "color": "O",
+          "action": "A6"
+        },
+        {
+          "color": "X",
+          "action": "A5"
+        },
+        {
+          "color": "O",
+          "action": "H6"
+        },
+        {
+          "color": "X",
+          "action": "G7"
+        },
+        {
+          "color": "O",
+          "action": "D3"
+        },
+        {
+          "color": "X",
+          "action": "E2"
+        },
+        {
+          "color": "O",
+          "action": "H8"
+        },
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "F3"
+        },
+        {
+          "color": "X",
+          "action": "E7"
+        },
+        {
+          "color": "O",
+          "action": "F4"
+        },
+        {
+          "color": "X",
+          "action": "F2"
+        },
+        {
+          "color": "O",
+          "action": "C8"
+        },
+        {
+          "color": "X",
+          "action": "H7"
+        },
+        {
+          "color": "O",
+          "action": "F8"
+        },
+        {
+          "color": "X",
+          "action": "A7"
+        },
+        {
+          "color": "O",
+          "action": "F1"
+        },
+        {
+          "color": "X",
+          "action": "G2"
+        },
+        {
+          "color": "O",
+          "action": "H1"
+        },
+        {
+          "color": "X",
+          "action": "G4"
+        },
+        {
+          "color": "O",
+          "action": "E1"
+        },
+        {
+          "color": "X",
+          "action": "E8"
+        },
+        {
+          "color": "O",
+          "action": "C5"
+        },
+        {
+          "color": "X",
+          "action": "G8"
+        },
+        {
+          "color": "O",
+          "action": "C1"
+        },
+        {
+          "color": "X",
+          "action": "G5"
+        },
+        {
+          "color": "O",
+          "action": "H5"
+        },
+        {
+          "color": "X",
+          "action": "D7"
+        },
+        {
+          "color": "O",
+          "action": "G3"
+        },
+        {
+          "color": "X",
+          "action": "B7"
+        },
+        {
+          "color": "O",
+          "action": "A8"
+        },
+        {
+          "color": "X",
+          "action": "B8"
+        },
+        {
+          "color": "O",
+          "action": "A4"
+        },
+        {
+          "color": "X",
+          "action": "B1"
+        },
+        {
+          "color": "O",
+          "action": "A1"
+        },
+        {
+          "color": "X",
+          "action": "H2"
+        },
+        {
+          "color": "O",
+          "action": "H3"
+        },
+        {
+          "color": "X",
+          "action": "B5"
+        },
+        {
+          "color": "O",
+          "action": "B4"
+        },
+        {
+          "color": "X",
+          "action": "B3"
+        },
+        {
+          "color": "O",
+          "action": "A3"
+        },
+        {
+          "color": "X",
+          "action": "H4"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "B2"
+        },
+        {
+          "color": "O",
+          "action": "D2"
+        },
+        {
+          "color": "X",
+          "action": "G1"
+        },
+        {
+          "color": "O",
+          "action": "A2"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "random",
+      "iterations": 64,
+      "seed": 102,
+      "ai_color": "O",
+      "outcome": "win",
+      "black": 21,
+      "white": 43,
+      "ai_disc_margin": 22,
+      "moves": 60,
+      "passes": 4,
+      "ai_total_seconds": 7.94122287404025,
+      "ai_moves": 31,
+      "max_move_seconds": 0.5306930419901619,
+      "total_iterations": 1984,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "OOXXXXXX",
+        "OOXOOOOO",
+        "XOOOXOOO",
+        "XOOOOOOO",
+        "XOOOOOOO",
+        "XOOOOOOO",
+        "XOOOOOOO",
+        "XXXXXXXX"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "F4"
+        },
+        {
+          "color": "X",
+          "action": "F3"
+        },
+        {
+          "color": "O",
+          "action": "D6"
+        },
+        {
+          "color": "X",
+          "action": "C3"
+        },
+        {
+          "color": "O",
+          "action": "G5"
+        },
+        {
+          "color": "X",
+          "action": "F6"
+        },
+        {
+          "color": "O",
+          "action": "D3"
+        },
+        {
+          "color": "X",
+          "action": "C6"
+        },
+        {
+          "color": "O",
+          "action": "B6"
+        },
+        {
+          "color": "X",
+          "action": "C4"
+        },
+        {
+          "color": "O",
+          "action": "G3"
+        },
+        {
+          "color": "X",
+          "action": "E3"
+        },
+        {
+          "color": "O",
+          "action": "D2"
+        },
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "E7"
+        },
+        {
+          "color": "X",
+          "action": "H3"
+        },
+        {
+          "color": "O",
+          "action": "F2"
+        },
+        {
+          "color": "X",
+          "action": "F1"
+        },
+        {
+          "color": "O",
+          "action": "C5"
+        },
+        {
+          "color": "X",
+          "action": "C1"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "H6"
+        },
+        {
+          "color": "O",
+          "action": "H5"
+        },
+        {
+          "color": "X",
+          "action": "E1"
+        },
+        {
+          "color": "O",
+          "action": "B2"
+        },
+        {
+          "color": "X",
+          "action": "A3"
+        },
+        {
+          "color": "O",
+          "action": "E2"
+        },
+        {
+          "color": "X",
+          "action": "E8"
+        },
+        {
+          "color": "O",
+          "action": "G2"
+        },
+        {
+          "color": "X",
+          "action": "A6"
+        },
+        {
+          "color": "O",
+          "action": "C2"
+        },
+        {
+          "color": "X",
+          "action": "H1"
+        },
+        {
+          "color": "O",
+          "action": "A1"
+        },
+        {
+          "color": "X",
+          "action": "H4"
+        },
+        {
+          "color": "O",
+          "action": "A7"
+        },
+        {
+          "color": "X",
+          "action": "A8"
+        },
+        {
+          "color": "O",
+          "action": "B5"
+        },
+        {
+          "color": "X",
+          "action": "A5"
+        },
+        {
+          "color": "O",
+          "action": "G4"
+        },
+        {
+          "color": "X",
+          "action": "C7"
+        },
+        {
+          "color": "O",
+          "action": "G6"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "G8"
+        },
+        {
+          "color": "X",
+          "action": "F8"
+        },
+        {
+          "color": "O",
+          "action": "B8"
+        },
+        {
+          "color": "X",
+          "action": "H8"
+        },
+        {
+          "color": "O",
+          "action": "D8"
+        },
+        {
+          "color": "X",
+          "action": "C8"
+        },
+        {
+          "color": "O",
+          "action": "H7"
+        },
+        {
+          "color": "X",
+          "action": "B3"
+        },
+        {
+          "color": "O",
+          "action": "G7"
+        },
+        {
+          "color": "X",
+          "action": "D7"
+        },
+        {
+          "color": "O",
+          "action": "B1"
+        },
+        {
+          "color": "X",
+          "action": "G1"
+        },
+        {
+          "color": "O",
+          "action": "H2"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": "A2"
+        },
+        {
+          "color": "X",
+          "action": "A4"
+        },
+        {
+          "color": "O",
+          "action": "B4"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": "B7"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "random",
+      "iterations": 64,
+      "seed": 103,
+      "ai_color": "X",
+      "outcome": "win",
+      "black": 35,
+      "white": 29,
+      "ai_disc_margin": 6,
+      "moves": 60,
+      "passes": 2,
+      "ai_total_seconds": 8.033809500993812,
+      "ai_moves": 30,
+      "max_move_seconds": 0.5341368329973193,
+      "total_iterations": 1920,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "OOOOOOOO",
+        "XOXXXOOX",
+        "XXOXOOOX",
+        "XXXOOXOX",
+        "XOXXXXOX",
+        "XOOXXXXX",
+        "XXXXXXXX",
+        "OXOOOOOO"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "D3"
+        },
+        {
+          "color": "O",
+          "action": "C3"
+        },
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "F6"
+        },
+        {
+          "color": "X",
+          "action": "B3"
+        },
+        {
+          "color": "O",
+          "action": "E3"
+        },
+        {
+          "color": "X",
+          "action": "G6"
+        },
+        {
+          "color": "O",
+          "action": "C6"
+        },
+        {
+          "color": "X",
+          "action": "F3"
+        },
+        {
+          "color": "O",
+          "action": "C2"
+        },
+        {
+          "color": "X",
+          "action": "B7"
+        },
+        {
+          "color": "O",
+          "action": "F4"
+        },
+        {
+          "color": "X",
+          "action": "D2"
+        },
+        {
+          "color": "O",
+          "action": "A8"
+        },
+        {
+          "color": "X",
+          "action": "B1"
+        },
+        {
+          "color": "O",
+          "action": "C4"
+        },
+        {
+          "color": "X",
+          "action": "B5"
+        },
+        {
+          "color": "O",
+          "action": "C1"
+        },
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "A1"
+        },
+        {
+          "color": "X",
+          "action": "E2"
+        },
+        {
+          "color": "O",
+          "action": "C5"
+        },
+        {
+          "color": "X",
+          "action": "D7"
+        },
+        {
+          "color": "O",
+          "action": "A3"
+        },
+        {
+          "color": "X",
+          "action": "B4"
+        },
+        {
+          "color": "O",
+          "action": "E1"
+        },
+        {
+          "color": "X",
+          "action": "F1"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "B2"
+        },
+        {
+          "color": "O",
+          "action": "A6"
+        },
+        {
+          "color": "X",
+          "action": "A4"
+        },
+        {
+          "color": "O",
+          "action": "A5"
+        },
+        {
+          "color": "X",
+          "action": "D6"
+        },
+        {
+          "color": "O",
+          "action": "D8"
+        },
+        {
+          "color": "X",
+          "action": "C7"
+        },
+        {
+          "color": "O",
+          "action": "C8"
+        },
+        {
+          "color": "X",
+          "action": "B8"
+        },
+        {
+          "color": "O",
+          "action": "H6"
+        },
+        {
+          "color": "X",
+          "action": "A7"
+        },
+        {
+          "color": "O",
+          "action": "B6"
+        },
+        {
+          "color": "X",
+          "action": "A2"
+        },
+        {
+          "color": "O",
+          "action": "G3"
+        },
+        {
+          "color": "X",
+          "action": "H3"
+        },
+        {
+          "color": "O",
+          "action": "F2"
+        },
+        {
+          "color": "X",
+          "action": "G4"
+        },
+        {
+          "color": "O",
+          "action": "H4"
+        },
+        {
+          "color": "X",
+          "action": "G2"
+        },
+        {
+          "color": "O",
+          "action": "H1"
+        },
+        {
+          "color": "X",
+          "action": "H5"
+        },
+        {
+          "color": "O",
+          "action": "G5"
+        },
+        {
+          "color": "X",
+          "action": "G7"
+        },
+        {
+          "color": "O",
+          "action": "H8"
+        },
+        {
+          "color": "X",
+          "action": "H2"
+        },
+        {
+          "color": "O",
+          "action": "E7"
+        },
+        {
+          "color": "X",
+          "action": "F8"
+        },
+        {
+          "color": "O",
+          "action": "E8"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "G8"
+        },
+        {
+          "color": "X",
+          "action": "H7"
+        },
+        {
+          "color": "O",
+          "action": "G1"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "random",
+      "iterations": 64,
+      "seed": 103,
+      "ai_color": "O",
+      "outcome": "win",
+      "black": 23,
+      "white": 41,
+      "ai_disc_margin": 18,
+      "moves": 60,
+      "passes": 2,
+      "ai_total_seconds": 7.826425915962318,
+      "ai_moves": 30,
+      "max_move_seconds": 0.5344171250035288,
+      "total_iterations": 1920,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "XXXOOOOX",
+        "OOOOOOOO",
+        "OOOXXXOO",
+        "OXOOXOOO",
+        "OXOOXOOO",
+        "OOXXOXOO",
+        "OOOXXOOO",
+        "XOXXXXXX"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "D3"
+        },
+        {
+          "color": "O",
+          "action": "E3"
+        },
+        {
+          "color": "X",
+          "action": "F3"
+        },
+        {
+          "color": "O",
+          "action": "E2"
+        },
+        {
+          "color": "X",
+          "action": "F6"
+        },
+        {
+          "color": "O",
+          "action": "G2"
+        },
+        {
+          "color": "X",
+          "action": "H1"
+        },
+        {
+          "color": "O",
+          "action": "C4"
+        },
+        {
+          "color": "X",
+          "action": "C3"
+        },
+        {
+          "color": "O",
+          "action": "E6"
+        },
+        {
+          "color": "X",
+          "action": "C6"
+        },
+        {
+          "color": "O",
+          "action": "C2"
+        },
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "G6"
+        },
+        {
+          "color": "X",
+          "action": "F4"
+        },
+        {
+          "color": "O",
+          "action": "G4"
+        },
+        {
+          "color": "X",
+          "action": "E1"
+        },
+        {
+          "color": "O",
+          "action": "B7"
+        },
+        {
+          "color": "X",
+          "action": "A8"
+        },
+        {
+          "color": "O",
+          "action": "F2"
+        },
+        {
+          "color": "X",
+          "action": "H5"
+        },
+        {
+          "color": "O",
+          "action": "H3"
+        },
+        {
+          "color": "X",
+          "action": "F1"
+        },
+        {
+          "color": "O",
+          "action": "C5"
+        },
+        {
+          "color": "X",
+          "action": "C1"
+        },
+        {
+          "color": "O",
+          "action": "B1"
+        },
+        {
+          "color": "X",
+          "action": "A1"
+        },
+        {
+          "color": "O",
+          "action": "G1"
+        },
+        {
+          "color": "X",
+          "action": "H4"
+        },
+        {
+          "color": "O",
+          "action": "H6"
+        },
+        {
+          "color": "X",
+          "action": "D6"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "F8"
+        },
+        {
+          "color": "X",
+          "action": "G3"
+        },
+        {
+          "color": "O",
+          "action": "B4"
+        },
+        {
+          "color": "X",
+          "action": "A3"
+        },
+        {
+          "color": "O",
+          "action": "E7"
+        },
+        {
+          "color": "X",
+          "action": "B3"
+        },
+        {
+          "color": "O",
+          "action": "C7"
+        },
+        {
+          "color": "X",
+          "action": "C8"
+        },
+        {
+          "color": "O",
+          "action": "B8"
+        },
+        {
+          "color": "X",
+          "action": "D7"
+        },
+        {
+          "color": "O",
+          "action": "B5"
+        },
+        {
+          "color": "X",
+          "action": "A4"
+        },
+        {
+          "color": "O",
+          "action": "A5"
+        },
+        {
+          "color": "X",
+          "action": "A6"
+        },
+        {
+          "color": "O",
+          "action": "A2"
+        },
+        {
+          "color": "X",
+          "action": "B6"
+        },
+        {
+          "color": "O",
+          "action": "G5"
+        },
+        {
+          "color": "X",
+          "action": "D2"
+        },
+        {
+          "color": "O",
+          "action": "A7"
+        },
+        {
+          "color": "X",
+          "action": "D8"
+        },
+        {
+          "color": "O",
+          "action": "B2"
+        },
+        {
+          "color": "X",
+          "action": "E8"
+        },
+        {
+          "color": "O",
+          "action": "H2"
+        },
+        {
+          "color": "X",
+          "action": "G7"
+        },
+        {
+          "color": "O",
+          "action": "G8"
+        },
+        {
+          "color": "X",
+          "action": "H8"
+        },
+        {
+          "color": "O",
+          "action": "H7"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "random",
+      "iterations": 64,
+      "seed": 104,
+      "ai_color": "X",
+      "outcome": "win",
+      "black": 44,
+      "white": 20,
+      "ai_disc_margin": 24,
+      "moves": 60,
+      "passes": 3,
+      "ai_total_seconds": 8.27782050195674,
+      "ai_moves": 31,
+      "max_move_seconds": 0.5323144160065567,
+      "total_iterations": 1984,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "OOOXOOOO",
+        "XOXXXOXX",
+        "XXOXOOOX",
+        "XXOXXXOX",
+        "XXOXXXOX",
+        "XXXXXXXX",
+        "XXXOOXXX",
+        "XXXXXXXO"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "D3"
+        },
+        {
+          "color": "O",
+          "action": "C3"
+        },
+        {
+          "color": "X",
+          "action": "B3"
+        },
+        {
+          "color": "O",
+          "action": "D6"
+        },
+        {
+          "color": "X",
+          "action": "C4"
+        },
+        {
+          "color": "O",
+          "action": "F3"
+        },
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "F6"
+        },
+        {
+          "color": "X",
+          "action": "D7"
+        },
+        {
+          "color": "O",
+          "action": "C6"
+        },
+        {
+          "color": "X",
+          "action": "G7"
+        },
+        {
+          "color": "O",
+          "action": "F4"
+        },
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "H8"
+        },
+        {
+          "color": "X",
+          "action": "B6"
+        },
+        {
+          "color": "O",
+          "action": "E3"
+        },
+        {
+          "color": "X",
+          "action": "F2"
+        },
+        {
+          "color": "O",
+          "action": "F1"
+        },
+        {
+          "color": "X",
+          "action": "G5"
+        },
+        {
+          "color": "O",
+          "action": "C5"
+        },
+        {
+          "color": "X",
+          "action": "G4"
+        },
+        {
+          "color": "O",
+          "action": "H6"
+        },
+        {
+          "color": "X",
+          "action": "E2"
+        },
+        {
+          "color": "O",
+          "action": "A6"
+        },
+        {
+          "color": "X",
+          "action": "G1"
+        },
+        {
+          "color": "O",
+          "action": "H1"
+        },
+        {
+          "color": "X",
+          "action": "B7"
+        },
+        {
+          "color": "O",
+          "action": "C8"
+        },
+        {
+          "color": "X",
+          "action": "A8"
+        },
+        {
+          "color": "O",
+          "action": "H3"
+        },
+        {
+          "color": "X",
+          "action": "C7"
+        },
+        {
+          "color": "O",
+          "action": "E1"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "F8"
+        },
+        {
+          "color": "X",
+          "action": "G2"
+        },
+        {
+          "color": "O",
+          "action": "A3"
+        },
+        {
+          "color": "X",
+          "action": "D8"
+        },
+        {
+          "color": "O",
+          "action": "E8"
+        },
+        {
+          "color": "X",
+          "action": "B4"
+        },
+        {
+          "color": "O",
+          "action": "A5"
+        },
+        {
+          "color": "X",
+          "action": "A7"
+        },
+        {
+          "color": "O",
+          "action": "G3"
+        },
+        {
+          "color": "X",
+          "action": "A4"
+        },
+        {
+          "color": "O",
+          "action": "E7"
+        },
+        {
+          "color": "X",
+          "action": "A2"
+        },
+        {
+          "color": "O",
+          "action": "B5"
+        },
+        {
+          "color": "X",
+          "action": "D2"
+        },
+        {
+          "color": "O",
+          "action": "C1"
+        },
+        {
+          "color": "X",
+          "action": "G6"
+        },
+        {
+          "color": "O",
+          "action": "H5"
+        },
+        {
+          "color": "X",
+          "action": "G8"
+        },
+        {
+          "color": "O",
+          "action": "C2"
+        },
+        {
+          "color": "X",
+          "action": "B8"
+        },
+        {
+          "color": "O",
+          "action": "B2"
+        },
+        {
+          "color": "X",
+          "action": "B1"
+        },
+        {
+          "color": "O",
+          "action": "A1"
+        },
+        {
+          "color": "X",
+          "action": "D1"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": "H2"
+        },
+        {
+          "color": "O",
+          "action": "H4"
+        },
+        {
+          "color": "X",
+          "action": "H7"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "random",
+      "iterations": 64,
+      "seed": 104,
+      "ai_color": "O",
+      "outcome": "win",
+      "black": 30,
+      "white": 34,
+      "ai_disc_margin": 4,
+      "moves": 60,
+      "passes": 2,
+      "ai_total_seconds": 7.698744165973039,
+      "ai_moves": 30,
+      "max_move_seconds": 0.5419284999952652,
+      "total_iterations": 1920,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "OOOOOOOX",
+        "XXOXXOOX",
+        "XXOOOOOX",
+        "OXXOOOOX",
+        "OXXXOOOX",
+        "OXXOXOOX",
+        "OXOOOXOO",
+        "XXXXXXXX"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "D6"
+        },
+        {
+          "color": "X",
+          "action": "C6"
+        },
+        {
+          "color": "O",
+          "action": "D7"
+        },
+        {
+          "color": "X",
+          "action": "C3"
+        },
+        {
+          "color": "O",
+          "action": "D3"
+        },
+        {
+          "color": "X",
+          "action": "C5"
+        },
+        {
+          "color": "O",
+          "action": "B3"
+        },
+        {
+          "color": "X",
+          "action": "C4"
+        },
+        {
+          "color": "O",
+          "action": "B5"
+        },
+        {
+          "color": "X",
+          "action": "C8"
+        },
+        {
+          "color": "O",
+          "action": "E8"
+        },
+        {
+          "color": "X",
+          "action": "D8"
+        },
+        {
+          "color": "O",
+          "action": "F7"
+        },
+        {
+          "color": "X",
+          "action": "F6"
+        },
+        {
+          "color": "O",
+          "action": "G6"
+        },
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "F3"
+        },
+        {
+          "color": "X",
+          "action": "E3"
+        },
+        {
+          "color": "O",
+          "action": "B4"
+        },
+        {
+          "color": "X",
+          "action": "F8"
+        },
+        {
+          "color": "O",
+          "action": "G5"
+        },
+        {
+          "color": "X",
+          "action": "F4"
+        },
+        {
+          "color": "O",
+          "action": "E2"
+        },
+        {
+          "color": "X",
+          "action": "H6"
+        },
+        {
+          "color": "O",
+          "action": "E7"
+        },
+        {
+          "color": "X",
+          "action": "A3"
+        },
+        {
+          "color": "O",
+          "action": "A5"
+        },
+        {
+          "color": "X",
+          "action": "E1"
+        },
+        {
+          "color": "O",
+          "action": "G7"
+        },
+        {
+          "color": "X",
+          "action": "A6"
+        },
+        {
+          "color": "O",
+          "action": "G3"
+        },
+        {
+          "color": "X",
+          "action": "H3"
+        },
+        {
+          "color": "O",
+          "action": "A4"
+        },
+        {
+          "color": "X",
+          "action": "B6"
+        },
+        {
+          "color": "O",
+          "action": "C7"
+        },
+        {
+          "color": "X",
+          "action": "C2"
+        },
+        {
+          "color": "O",
+          "action": "G4"
+        },
+        {
+          "color": "X",
+          "action": "H8"
+        },
+        {
+          "color": "O",
+          "action": "B8"
+        },
+        {
+          "color": "X",
+          "action": "A8"
+        },
+        {
+          "color": "O",
+          "action": "A7"
+        },
+        {
+          "color": "X",
+          "action": "H5"
+        },
+        {
+          "color": "O",
+          "action": "F1"
+        },
+        {
+          "color": "X",
+          "action": "D1"
+        },
+        {
+          "color": "O",
+          "action": "H4"
+        },
+        {
+          "color": "X",
+          "action": "D2"
+        },
+        {
+          "color": "O",
+          "action": "C1"
+        },
+        {
+          "color": "X",
+          "action": "F2"
+        },
+        {
+          "color": "O",
+          "action": "H2"
+        },
+        {
+          "color": "X",
+          "action": "H1"
+        },
+        {
+          "color": "O",
+          "action": "H7"
+        },
+        {
+          "color": "X",
+          "action": "B2"
+        },
+        {
+          "color": "O",
+          "action": "A1"
+        },
+        {
+          "color": "X",
+          "action": "A2"
+        },
+        {
+          "color": "O",
+          "action": "G2"
+        },
+        {
+          "color": "X",
+          "action": "B7"
+        },
+        {
+          "color": "O",
+          "action": "B1"
+        },
+        {
+          "color": "X",
+          "action": "G8"
+        },
+        {
+          "color": "O",
+          "action": "G1"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "roxanne",
+      "iterations": 16,
+      "seed": 101,
+      "ai_color": "X",
+      "outcome": "win",
+      "black": 33,
+      "white": 31,
+      "ai_disc_margin": 2,
+      "moves": 60,
+      "passes": 3,
+      "ai_total_seconds": 1.9773718329670373,
+      "ai_moves": 31,
+      "max_move_seconds": 0.12792574999912176,
+      "total_iterations": 496,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "OOOOOOOO",
+        "XXXXXXXX",
+        "XOOXOXXX",
+        "XOXOXXXX",
+        "XOXOOOXO",
+        "XXXOOXOO",
+        "XXXXXXOO",
+        "OOOOOOXO"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "F6"
+        },
+        {
+          "color": "X",
+          "action": "C4"
+        },
+        {
+          "color": "O",
+          "action": "C3"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "E3"
+        },
+        {
+          "color": "X",
+          "action": "F4"
+        },
+        {
+          "color": "O",
+          "action": "C5"
+        },
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "F3"
+        },
+        {
+          "color": "X",
+          "action": "B5"
+        },
+        {
+          "color": "O",
+          "action": "C6"
+        },
+        {
+          "color": "X",
+          "action": "D3"
+        },
+        {
+          "color": "O",
+          "action": "F8"
+        },
+        {
+          "color": "X",
+          "action": "E2"
+        },
+        {
+          "color": "O",
+          "action": "D6"
+        },
+        {
+          "color": "X",
+          "action": "E7"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "C2"
+        },
+        {
+          "color": "O",
+          "action": "C1"
+        },
+        {
+          "color": "X",
+          "action": "B3"
+        },
+        {
+          "color": "O",
+          "action": "A3"
+        },
+        {
+          "color": "X",
+          "action": "D2"
+        },
+        {
+          "color": "O",
+          "action": "A6"
+        },
+        {
+          "color": "X",
+          "action": "B1"
+        },
+        {
+          "color": "O",
+          "action": "A1"
+        },
+        {
+          "color": "X",
+          "action": "B4"
+        },
+        {
+          "color": "O",
+          "action": "A4"
+        },
+        {
+          "color": "X",
+          "action": "A5"
+        },
+        {
+          "color": "O",
+          "action": "E8"
+        },
+        {
+          "color": "X",
+          "action": "A2"
+        },
+        {
+          "color": "O",
+          "action": "C7"
+        },
+        {
+          "color": "X",
+          "action": "G6"
+        },
+        {
+          "color": "O",
+          "action": "H6"
+        },
+        {
+          "color": "X",
+          "action": "B7"
+        },
+        {
+          "color": "O",
+          "action": "A8"
+        },
+        {
+          "color": "X",
+          "action": "F1"
+        },
+        {
+          "color": "O",
+          "action": "E1"
+        },
+        {
+          "color": "X",
+          "action": "G3"
+        },
+        {
+          "color": "O",
+          "action": "F2"
+        },
+        {
+          "color": "X",
+          "action": "C8"
+        },
+        {
+          "color": "O",
+          "action": "H3"
+        },
+        {
+          "color": "X",
+          "action": "H7"
+        },
+        {
+          "color": "O",
+          "action": "H8"
+        },
+        {
+          "color": "X",
+          "action": "G2"
+        },
+        {
+          "color": "O",
+          "action": "H1"
+        },
+        {
+          "color": "X",
+          "action": "B6"
+        },
+        {
+          "color": "O",
+          "action": "H5"
+        },
+        {
+          "color": "X",
+          "action": "G4"
+        },
+        {
+          "color": "O",
+          "action": "G5"
+        },
+        {
+          "color": "X",
+          "action": "G8"
+        },
+        {
+          "color": "O",
+          "action": "D7"
+        },
+        {
+          "color": "X",
+          "action": "B8"
+        },
+        {
+          "color": "O",
+          "action": "D8"
+        },
+        {
+          "color": "X",
+          "action": "G7"
+        },
+        {
+          "color": "O",
+          "action": "B2"
+        },
+        {
+          "color": "X",
+          "action": "A7"
+        },
+        {
+          "color": "O",
+          "action": "G1"
+        },
+        {
+          "color": "X",
+          "action": "H4"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": "H2"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "roxanne",
+      "iterations": 16,
+      "seed": 101,
+      "ai_color": "O",
+      "outcome": "win",
+      "black": 30,
+      "white": 34,
+      "ai_disc_margin": 4,
+      "moves": 60,
+      "passes": 3,
+      "ai_total_seconds": 1.945980163931381,
+      "ai_moves": 29,
+      "max_move_seconds": 0.12743512500310317,
+      "total_iterations": 464,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "XXXXXOOX",
+        "OOOOOOOX",
+        "OOXOOOXX",
+        "OXOXOXOX",
+        "OOXOXXOX",
+        "OOXXXXOX",
+        "OOXXXXXX",
+        "OOOOOOOX"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "D6"
+        },
+        {
+          "color": "X",
+          "action": "C6"
+        },
+        {
+          "color": "O",
+          "action": "B6"
+        },
+        {
+          "color": "X",
+          "action": "C3"
+        },
+        {
+          "color": "O",
+          "action": "F3"
+        },
+        {
+          "color": "X",
+          "action": "E3"
+        },
+        {
+          "color": "O",
+          "action": "G5"
+        },
+        {
+          "color": "X",
+          "action": "F6"
+        },
+        {
+          "color": "O",
+          "action": "F4"
+        },
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "E7"
+        },
+        {
+          "color": "X",
+          "action": "C4"
+        },
+        {
+          "color": "O",
+          "action": "B2"
+        },
+        {
+          "color": "X",
+          "action": "C5"
+        },
+        {
+          "color": "O",
+          "action": "D3"
+        },
+        {
+          "color": "X",
+          "action": "F8"
+        },
+        {
+          "color": "O",
+          "action": "B3"
+        },
+        {
+          "color": "X",
+          "action": "A6"
+        },
+        {
+          "color": "O",
+          "action": "B7"
+        },
+        {
+          "color": "X",
+          "action": "C8"
+        },
+        {
+          "color": "O",
+          "action": "A8"
+        },
+        {
+          "color": "X",
+          "action": "H5"
+        },
+        {
+          "color": "O",
+          "action": "D8"
+        },
+        {
+          "color": "X",
+          "action": "A1"
+        },
+        {
+          "color": "O",
+          "action": "G6"
+        },
+        {
+          "color": "X",
+          "action": "A3"
+        },
+        {
+          "color": "O",
+          "action": "B4"
+        },
+        {
+          "color": "X",
+          "action": "H6"
+        },
+        {
+          "color": "O",
+          "action": "B1"
+        },
+        {
+          "color": "X",
+          "action": "C1"
+        },
+        {
+          "color": "O",
+          "action": "H4"
+        },
+        {
+          "color": "X",
+          "action": "H3"
+        },
+        {
+          "color": "O",
+          "action": "B8"
+        },
+        {
+          "color": "X",
+          "action": "E8"
+        },
+        {
+          "color": "O",
+          "action": "D2"
+        },
+        {
+          "color": "X",
+          "action": "D1"
+        },
+        {
+          "color": "O",
+          "action": "C2"
+        },
+        {
+          "color": "X",
+          "action": "A5"
+        },
+        {
+          "color": "O",
+          "action": "B5"
+        },
+        {
+          "color": "X",
+          "action": "A4"
+        },
+        {
+          "color": "O",
+          "action": "G8"
+        },
+        {
+          "color": "X",
+          "action": "G3"
+        },
+        {
+          "color": "O",
+          "action": "G4"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "H7"
+        },
+        {
+          "color": "X",
+          "action": "H8"
+        },
+        {
+          "color": "O",
+          "action": "G2"
+        },
+        {
+          "color": "X",
+          "action": "H1"
+        },
+        {
+          "color": "O",
+          "action": "A2"
+        },
+        {
+          "color": "X",
+          "action": "F2"
+        },
+        {
+          "color": "O",
+          "action": "F1"
+        },
+        {
+          "color": "X",
+          "action": "E1"
+        },
+        {
+          "color": "O",
+          "action": "A7"
+        },
+        {
+          "color": "X",
+          "action": "C7"
+        },
+        {
+          "color": "O",
+          "action": "E2"
+        },
+        {
+          "color": "X",
+          "action": "D7"
+        },
+        {
+          "color": "O",
+          "action": "G1"
+        },
+        {
+          "color": "X",
+          "action": "G7"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": "H2"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "roxanne",
+      "iterations": 16,
+      "seed": 102,
+      "ai_color": "X",
+      "outcome": "win",
+      "black": 35,
+      "white": 29,
+      "ai_disc_margin": 6,
+      "moves": 60,
+      "passes": 4,
+      "ai_total_seconds": 2.01117037597578,
+      "ai_moves": 31,
+      "max_move_seconds": 0.127515084008337,
+      "total_iterations": 496,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "OOOOXXXO",
+        "XOXXOXXX",
+        "XXOXXOXX",
+        "XXXXOOXX",
+        "XXXXOOXX",
+        "XXOOOOOO",
+        "XXXXXOOO",
+        "OXOOOOOO"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "F6"
+        },
+        {
+          "color": "X",
+          "action": "D3"
+        },
+        {
+          "color": "O",
+          "action": "C3"
+        },
+        {
+          "color": "X",
+          "action": "B3"
+        },
+        {
+          "color": "O",
+          "action": "C5"
+        },
+        {
+          "color": "X",
+          "action": "D6"
+        },
+        {
+          "color": "O",
+          "action": "E3"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "C6"
+        },
+        {
+          "color": "X",
+          "action": "B5"
+        },
+        {
+          "color": "O",
+          "action": "C4"
+        },
+        {
+          "color": "X",
+          "action": "B4"
+        },
+        {
+          "color": "O",
+          "action": "E6"
+        },
+        {
+          "color": "X",
+          "action": "F4"
+        },
+        {
+          "color": "O",
+          "action": "F3"
+        },
+        {
+          "color": "X",
+          "action": "F2"
+        },
+        {
+          "color": "O",
+          "action": "A3"
+        },
+        {
+          "color": "X",
+          "action": "A4"
+        },
+        {
+          "color": "O",
+          "action": "A5"
+        },
+        {
+          "color": "X",
+          "action": "B7"
+        },
+        {
+          "color": "O",
+          "action": "C2"
+        },
+        {
+          "color": "X",
+          "action": "C1"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "D7"
+        },
+        {
+          "color": "O",
+          "action": "E8"
+        },
+        {
+          "color": "X",
+          "action": "A6"
+        },
+        {
+          "color": "O",
+          "action": "A8"
+        },
+        {
+          "color": "X",
+          "action": "B1"
+        },
+        {
+          "color": "O",
+          "action": "A1"
+        },
+        {
+          "color": "X",
+          "action": "C7"
+        },
+        {
+          "color": "O",
+          "action": "C8"
+        },
+        {
+          "color": "X",
+          "action": "B2"
+        },
+        {
+          "color": "O",
+          "action": "G3"
+        },
+        {
+          "color": "X",
+          "action": "H4"
+        },
+        {
+          "color": "O",
+          "action": "F8"
+        },
+        {
+          "color": "X",
+          "action": "G4"
+        },
+        {
+          "color": "O",
+          "action": "F1"
+        },
+        {
+          "color": "X",
+          "action": "B6"
+        },
+        {
+          "color": "O",
+          "action": "H3"
+        },
+        {
+          "color": "X",
+          "action": "G2"
+        },
+        {
+          "color": "O",
+          "action": "H1"
+        },
+        {
+          "color": "X",
+          "action": "G5"
+        },
+        {
+          "color": "O",
+          "action": "H6"
+        },
+        {
+          "color": "X",
+          "action": "H5"
+        },
+        {
+          "color": "O",
+          "action": "G6"
+        },
+        {
+          "color": "X",
+          "action": "B8"
+        },
+        {
+          "color": "O",
+          "action": "D8"
+        },
+        {
+          "color": "X",
+          "action": "A7"
+        },
+        {
+          "color": "O",
+          "action": "E7"
+        },
+        {
+          "color": "X",
+          "action": "A2"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": "D2"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": "E1"
+        },
+        {
+          "color": "O",
+          "action": "E2"
+        },
+        {
+          "color": "X",
+          "action": "G7"
+        },
+        {
+          "color": "O",
+          "action": "H8"
+        },
+        {
+          "color": "X",
+          "action": "G1"
+        },
+        {
+          "color": "O",
+          "action": "H7"
+        },
+        {
+          "color": "X",
+          "action": "H2"
+        },
+        {
+          "color": "O",
+          "action": "G8"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "roxanne",
+      "iterations": 16,
+      "seed": 102,
+      "ai_color": "O",
+      "outcome": "win",
+      "black": 31,
+      "white": 33,
+      "ai_disc_margin": 2,
+      "moves": 60,
+      "passes": 4,
+      "ai_total_seconds": 1.995392502984032,
+      "ai_moves": 31,
+      "max_move_seconds": 0.1265762499970151,
+      "total_iterations": 496,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "XXXXXXXX",
+        "OOOOOXXO",
+        "OOXXOXXO",
+        "OXOXXXXO",
+        "OXOOOXOO",
+        "OOXOOOXX",
+        "OXOOOOXX",
+        "XXXOOOOX"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "D6"
+        },
+        {
+          "color": "X",
+          "action": "C6"
+        },
+        {
+          "color": "O",
+          "action": "B6"
+        },
+        {
+          "color": "X",
+          "action": "C3"
+        },
+        {
+          "color": "O",
+          "action": "F4"
+        },
+        {
+          "color": "X",
+          "action": "F6"
+        },
+        {
+          "color": "O",
+          "action": "C4"
+        },
+        {
+          "color": "X",
+          "action": "F3"
+        },
+        {
+          "color": "O",
+          "action": "B2"
+        },
+        {
+          "color": "X",
+          "action": "A1"
+        },
+        {
+          "color": "O",
+          "action": "G2"
+        },
+        {
+          "color": "X",
+          "action": "E3"
+        },
+        {
+          "color": "O",
+          "action": "D3"
+        },
+        {
+          "color": "X",
+          "action": "H1"
+        },
+        {
+          "color": "O",
+          "action": "G6"
+        },
+        {
+          "color": "X",
+          "action": "C5"
+        },
+        {
+          "color": "O",
+          "action": "C2"
+        },
+        {
+          "color": "X",
+          "action": "H6"
+        },
+        {
+          "color": "O",
+          "action": "F2"
+        },
+        {
+          "color": "X",
+          "action": "F1"
+        },
+        {
+          "color": "O",
+          "action": "G3"
+        },
+        {
+          "color": "X",
+          "action": "H4"
+        },
+        {
+          "color": "O",
+          "action": "H7"
+        },
+        {
+          "color": "X",
+          "action": "H8"
+        },
+        {
+          "color": "O",
+          "action": "E6"
+        },
+        {
+          "color": "X",
+          "action": "A6"
+        },
+        {
+          "color": "O",
+          "action": "B7"
+        },
+        {
+          "color": "X",
+          "action": "A8"
+        },
+        {
+          "color": "O",
+          "action": "A7"
+        },
+        {
+          "color": "X",
+          "action": "C1"
+        },
+        {
+          "color": "O",
+          "action": "H3"
+        },
+        {
+          "color": "X",
+          "action": "D2"
+        },
+        {
+          "color": "O",
+          "action": "B4"
+        },
+        {
+          "color": "X",
+          "action": "A3"
+        },
+        {
+          "color": "O",
+          "action": "B1"
+        },
+        {
+          "color": "X",
+          "action": "B3"
+        },
+        {
+          "color": "O",
+          "action": "B5"
+        },
+        {
+          "color": "X",
+          "action": "A5"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "E1"
+        },
+        {
+          "color": "O",
+          "action": "G7"
+        },
+        {
+          "color": "X",
+          "action": "F8"
+        },
+        {
+          "color": "O",
+          "action": "C7"
+        },
+        {
+          "color": "X",
+          "action": "C8"
+        },
+        {
+          "color": "O",
+          "action": "A4"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "E2"
+        },
+        {
+          "color": "X",
+          "action": "D7"
+        },
+        {
+          "color": "O",
+          "action": "E7"
+        },
+        {
+          "color": "X",
+          "action": "E8"
+        },
+        {
+          "color": "O",
+          "action": "H2"
+        },
+        {
+          "color": "X",
+          "action": "B8"
+        },
+        {
+          "color": "O",
+          "action": "H5"
+        },
+        {
+          "color": "X",
+          "action": "G1"
+        },
+        {
+          "color": "O",
+          "action": "G5"
+        },
+        {
+          "color": "X",
+          "action": "G4"
+        },
+        {
+          "color": "O",
+          "action": "G8"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": "A2"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": "D8"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "roxanne",
+      "iterations": 16,
+      "seed": 103,
+      "ai_color": "X",
+      "outcome": "win",
+      "black": 34,
+      "white": 30,
+      "ai_disc_margin": 4,
+      "moves": 60,
+      "passes": 3,
+      "ai_total_seconds": 2.0061014169914415,
+      "ai_moves": 31,
+      "max_move_seconds": 0.1314180839981418,
+      "total_iterations": 496,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "OOOOOOOO",
+        "XXXXXXXX",
+        "OXOXXOXX",
+        "OOXOOXOX",
+        "OOXXXXOX",
+        "OOOXXOXX",
+        "OOOOOXXX",
+        "OXXXXXXO"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "C4"
+        },
+        {
+          "color": "O",
+          "action": "C3"
+        },
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "F6"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "E3"
+        },
+        {
+          "color": "X",
+          "action": "F3"
+        },
+        {
+          "color": "O",
+          "action": "F4"
+        },
+        {
+          "color": "X",
+          "action": "D3"
+        },
+        {
+          "color": "O",
+          "action": "C5"
+        },
+        {
+          "color": "X",
+          "action": "B4"
+        },
+        {
+          "color": "O",
+          "action": "A3"
+        },
+        {
+          "color": "X",
+          "action": "C2"
+        },
+        {
+          "color": "O",
+          "action": "C1"
+        },
+        {
+          "color": "X",
+          "action": "G4"
+        },
+        {
+          "color": "O",
+          "action": "H4"
+        },
+        {
+          "color": "X",
+          "action": "B6"
+        },
+        {
+          "color": "O",
+          "action": "C6"
+        },
+        {
+          "color": "X",
+          "action": "B2"
+        },
+        {
+          "color": "O",
+          "action": "A1"
+        },
+        {
+          "color": "X",
+          "action": "B5"
+        },
+        {
+          "color": "O",
+          "action": "E6"
+        },
+        {
+          "color": "X",
+          "action": "G5"
+        },
+        {
+          "color": "O",
+          "action": "D6"
+        },
+        {
+          "color": "X",
+          "action": "D7"
+        },
+        {
+          "color": "O",
+          "action": "C8"
+        },
+        {
+          "color": "X",
+          "action": "A4"
+        },
+        {
+          "color": "O",
+          "action": "F8"
+        },
+        {
+          "color": "X",
+          "action": "G3"
+        },
+        {
+          "color": "O",
+          "action": "H3"
+        },
+        {
+          "color": "X",
+          "action": "G6"
+        },
+        {
+          "color": "O",
+          "action": "A6"
+        },
+        {
+          "color": "X",
+          "action": "E2"
+        },
+        {
+          "color": "O",
+          "action": "F1"
+        },
+        {
+          "color": "X",
+          "action": "A5"
+        },
+        {
+          "color": "O",
+          "action": "H6"
+        },
+        {
+          "color": "X",
+          "action": "D2"
+        },
+        {
+          "color": "O",
+          "action": "H5"
+        },
+        {
+          "color": "X",
+          "action": "B1"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "F2"
+        },
+        {
+          "color": "O",
+          "action": "E1"
+        },
+        {
+          "color": "X",
+          "action": "E7"
+        },
+        {
+          "color": "O",
+          "action": "E8"
+        },
+        {
+          "color": "X",
+          "action": "G1"
+        },
+        {
+          "color": "O",
+          "action": "H1"
+        },
+        {
+          "color": "X",
+          "action": "G7"
+        },
+        {
+          "color": "O",
+          "action": "H8"
+        },
+        {
+          "color": "X",
+          "action": "D8"
+        },
+        {
+          "color": "O",
+          "action": "B3"
+        },
+        {
+          "color": "X",
+          "action": "A7"
+        },
+        {
+          "color": "O",
+          "action": "A8"
+        },
+        {
+          "color": "X",
+          "action": "A2"
+        },
+        {
+          "color": "O",
+          "action": "C7"
+        },
+        {
+          "color": "X",
+          "action": "B8"
+        },
+        {
+          "color": "O",
+          "action": "B7"
+        },
+        {
+          "color": "X",
+          "action": "H7"
+        },
+        {
+          "color": "O",
+          "action": "G2"
+        },
+        {
+          "color": "X",
+          "action": "H2"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": "G8"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "roxanne",
+      "iterations": 16,
+      "seed": 103,
+      "ai_color": "O",
+      "outcome": "win",
+      "black": 26,
+      "white": 38,
+      "ai_disc_margin": 12,
+      "moves": 60,
+      "passes": 4,
+      "ai_total_seconds": 1.9391512910078745,
+      "ai_moves": 31,
+      "max_move_seconds": 0.127272208002978,
+      "total_iterations": 496,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "XXXXXXXX",
+        "OXXXXOOO",
+        "OXXOOXOO",
+        "OXOOOOXO",
+        "OOOOOOXO",
+        "OOOOOXOO",
+        "OOOOOOOO",
+        "OXXXXXXX"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "D3"
+        },
+        {
+          "color": "O",
+          "action": "E3"
+        },
+        {
+          "color": "X",
+          "action": "F3"
+        },
+        {
+          "color": "O",
+          "action": "C5"
+        },
+        {
+          "color": "X",
+          "action": "F6"
+        },
+        {
+          "color": "O",
+          "action": "F5"
+        },
+        {
+          "color": "X",
+          "action": "C6"
+        },
+        {
+          "color": "O",
+          "action": "C2"
+        },
+        {
+          "color": "X",
+          "action": "C3"
+        },
+        {
+          "color": "O",
+          "action": "F7"
+        },
+        {
+          "color": "X",
+          "action": "C4"
+        },
+        {
+          "color": "O",
+          "action": "B4"
+        },
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "F4"
+        },
+        {
+          "color": "X",
+          "action": "C1"
+        },
+        {
+          "color": "O",
+          "action": "E2"
+        },
+        {
+          "color": "X",
+          "action": "A3"
+        },
+        {
+          "color": "O",
+          "action": "D7"
+        },
+        {
+          "color": "X",
+          "action": "F8"
+        },
+        {
+          "color": "O",
+          "action": "B3"
+        },
+        {
+          "color": "X",
+          "action": "D6"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "C8"
+        },
+        {
+          "color": "O",
+          "action": "B1"
+        },
+        {
+          "color": "X",
+          "action": "E1"
+        },
+        {
+          "color": "O",
+          "action": "G4"
+        },
+        {
+          "color": "X",
+          "action": "A1"
+        },
+        {
+          "color": "O",
+          "action": "B6"
+        },
+        {
+          "color": "X",
+          "action": "H3"
+        },
+        {
+          "color": "O",
+          "action": "G7"
+        },
+        {
+          "color": "X",
+          "action": "A6"
+        },
+        {
+          "color": "O",
+          "action": "G6"
+        },
+        {
+          "color": "X",
+          "action": "H6"
+        },
+        {
+          "color": "O",
+          "action": "E7"
+        },
+        {
+          "color": "X",
+          "action": "D8"
+        },
+        {
+          "color": "O",
+          "action": "E8"
+        },
+        {
+          "color": "X",
+          "action": "A4"
+        },
+        {
+          "color": "O",
+          "action": "D2"
+        },
+        {
+          "color": "X",
+          "action": "F2"
+        },
+        {
+          "color": "O",
+          "action": "C7"
+        },
+        {
+          "color": "X",
+          "action": "B5"
+        },
+        {
+          "color": "O",
+          "action": "A2"
+        },
+        {
+          "color": "X",
+          "action": "B7"
+        },
+        {
+          "color": "O",
+          "action": "G8"
+        },
+        {
+          "color": "X",
+          "action": "H8"
+        },
+        {
+          "color": "O",
+          "action": "H5"
+        },
+        {
+          "color": "X",
+          "action": "H4"
+        },
+        {
+          "color": "O",
+          "action": "G3"
+        },
+        {
+          "color": "X",
+          "action": "G5"
+        },
+        {
+          "color": "O",
+          "action": "F1"
+        },
+        {
+          "color": "X",
+          "action": "B2"
+        },
+        {
+          "color": "O",
+          "action": "A5"
+        },
+        {
+          "color": "X",
+          "action": "G2"
+        },
+        {
+          "color": "O",
+          "action": "G1"
+        },
+        {
+          "color": "X",
+          "action": "H1"
+        },
+        {
+          "color": "O",
+          "action": "A8"
+        },
+        {
+          "color": "X",
+          "action": "B8"
+        },
+        {
+          "color": "O",
+          "action": "H2"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": "A7"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": "H7"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "roxanne",
+      "iterations": 16,
+      "seed": 104,
+      "ai_color": "X",
+      "outcome": "win",
+      "black": 37,
+      "white": 27,
+      "ai_disc_margin": 10,
+      "moves": 60,
+      "passes": 3,
+      "ai_total_seconds": 2.0271415439929115,
+      "ai_moves": 31,
+      "max_move_seconds": 0.12890837500162888,
+      "total_iterations": 496,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "OXXXXXXO",
+        "OOXOOOXX",
+        "OXXOOOXX",
+        "OXOOOXXX",
+        "OXOOOOXX",
+        "OXOOOXXX",
+        "OXXXXXXX",
+        "OXXXXXXO"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "C4"
+        },
+        {
+          "color": "O",
+          "action": "C3"
+        },
+        {
+          "color": "X",
+          "action": "C2"
+        },
+        {
+          "color": "O",
+          "action": "D6"
+        },
+        {
+          "color": "X",
+          "action": "C6"
+        },
+        {
+          "color": "O",
+          "action": "C5"
+        },
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "F6"
+        },
+        {
+          "color": "X",
+          "action": "B4"
+        },
+        {
+          "color": "O",
+          "action": "F4"
+        },
+        {
+          "color": "X",
+          "action": "G3"
+        },
+        {
+          "color": "O",
+          "action": "A4"
+        },
+        {
+          "color": "X",
+          "action": "G7"
+        },
+        {
+          "color": "O",
+          "action": "H8"
+        },
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "F3"
+        },
+        {
+          "color": "X",
+          "action": "G6"
+        },
+        {
+          "color": "O",
+          "action": "C1"
+        },
+        {
+          "color": "X",
+          "action": "B3"
+        },
+        {
+          "color": "O",
+          "action": "H3"
+        },
+        {
+          "color": "X",
+          "action": "G5"
+        },
+        {
+          "color": "O",
+          "action": "H6"
+        },
+        {
+          "color": "X",
+          "action": "B2"
+        },
+        {
+          "color": "O",
+          "action": "A1"
+        },
+        {
+          "color": "X",
+          "action": "F2"
+        },
+        {
+          "color": "O",
+          "action": "E3"
+        },
+        {
+          "color": "X",
+          "action": "A3"
+        },
+        {
+          "color": "O",
+          "action": "F1"
+        },
+        {
+          "color": "X",
+          "action": "G2"
+        },
+        {
+          "color": "O",
+          "action": "A5"
+        },
+        {
+          "color": "X",
+          "action": "A6"
+        },
+        {
+          "color": "O",
+          "action": "C7"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "H1"
+        },
+        {
+          "color": "X",
+          "action": "D1"
+        },
+        {
+          "color": "O",
+          "action": "F8"
+        },
+        {
+          "color": "X",
+          "action": "B5"
+        },
+        {
+          "color": "O",
+          "action": "E1"
+        },
+        {
+          "color": "X",
+          "action": "B1"
+        },
+        {
+          "color": "O",
+          "action": "H5"
+        },
+        {
+          "color": "X",
+          "action": "D7"
+        },
+        {
+          "color": "O",
+          "action": "C8"
+        },
+        {
+          "color": "X",
+          "action": "E8"
+        },
+        {
+          "color": "O",
+          "action": "D8"
+        },
+        {
+          "color": "X",
+          "action": "E7"
+        },
+        {
+          "color": "O",
+          "action": "B6"
+        },
+        {
+          "color": "X",
+          "action": "D2"
+        },
+        {
+          "color": "O",
+          "action": "D3"
+        },
+        {
+          "color": "X",
+          "action": "G8"
+        },
+        {
+          "color": "O",
+          "action": "A2"
+        },
+        {
+          "color": "X",
+          "action": "H7"
+        },
+        {
+          "color": "O",
+          "action": "G4"
+        },
+        {
+          "color": "X",
+          "action": "H4"
+        },
+        {
+          "color": "O",
+          "action": "A7"
+        },
+        {
+          "color": "X",
+          "action": "H2"
+        },
+        {
+          "color": "O",
+          "action": "E2"
+        },
+        {
+          "color": "X",
+          "action": "G1"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": "B7"
+        },
+        {
+          "color": "O",
+          "action": "A8"
+        },
+        {
+          "color": "X",
+          "action": "B8"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "roxanne",
+      "iterations": 16,
+      "seed": 104,
+      "ai_color": "O",
+      "outcome": "win",
+      "black": 23,
+      "white": 41,
+      "ai_disc_margin": 18,
+      "moves": 60,
+      "passes": 4,
+      "ai_total_seconds": 1.9560075819899794,
+      "ai_moves": 31,
+      "max_move_seconds": 0.12920399999711663,
+      "total_iterations": 496,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "XOOOXXXX",
+        "XOOOOOOO",
+        "XOXOXOOO",
+        "XXXOOOXO",
+        "XXXXOOXO",
+        "XOXXXOOO",
+        "OOOOOOOO",
+        "XOOOOOOO"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "D6"
+        },
+        {
+          "color": "X",
+          "action": "C6"
+        },
+        {
+          "color": "O",
+          "action": "D7"
+        },
+        {
+          "color": "X",
+          "action": "C3"
+        },
+        {
+          "color": "O",
+          "action": "D3"
+        },
+        {
+          "color": "X",
+          "action": "C5"
+        },
+        {
+          "color": "O",
+          "action": "F5"
+        },
+        {
+          "color": "X",
+          "action": "F3"
+        },
+        {
+          "color": "O",
+          "action": "B2"
+        },
+        {
+          "color": "X",
+          "action": "A1"
+        },
+        {
+          "color": "O",
+          "action": "B6"
+        },
+        {
+          "color": "X",
+          "action": "E3"
+        },
+        {
+          "color": "O",
+          "action": "C2"
+        },
+        {
+          "color": "X",
+          "action": "F4"
+        },
+        {
+          "color": "O",
+          "action": "A2"
+        },
+        {
+          "color": "X",
+          "action": "F6"
+        },
+        {
+          "color": "O",
+          "action": "C4"
+        },
+        {
+          "color": "X",
+          "action": "A6"
+        },
+        {
+          "color": "O",
+          "action": "F2"
+        },
+        {
+          "color": "X",
+          "action": "F1"
+        },
+        {
+          "color": "O",
+          "action": "B7"
+        },
+        {
+          "color": "X",
+          "action": "A8"
+        },
+        {
+          "color": "O",
+          "action": "G4"
+        },
+        {
+          "color": "X",
+          "action": "C1"
+        },
+        {
+          "color": "O",
+          "action": "D2"
+        },
+        {
+          "color": "X",
+          "action": "A3"
+        },
+        {
+          "color": "O",
+          "action": "B4"
+        },
+        {
+          "color": "X",
+          "action": "E8"
+        },
+        {
+          "color": "O",
+          "action": "D8"
+        },
+        {
+          "color": "X",
+          "action": "C8"
+        },
+        {
+          "color": "O",
+          "action": "B5"
+        },
+        {
+          "color": "X",
+          "action": "H3"
+        },
+        {
+          "color": "O",
+          "action": "G5"
+        },
+        {
+          "color": "X",
+          "action": "H6"
+        },
+        {
+          "color": "O",
+          "action": "A7"
+        },
+        {
+          "color": "X",
+          "action": "A5"
+        },
+        {
+          "color": "O",
+          "action": "G1"
+        },
+        {
+          "color": "X",
+          "action": "H1"
+        },
+        {
+          "color": "O",
+          "action": "G3"
+        },
+        {
+          "color": "X",
+          "action": "C7"
+        },
+        {
+          "color": "O",
+          "action": "H4"
+        },
+        {
+          "color": "X",
+          "action": "H5"
+        },
+        {
+          "color": "O",
+          "action": "G6"
+        },
+        {
+          "color": "X",
+          "action": "E1"
+        },
+        {
+          "color": "O",
+          "action": "E7"
+        },
+        {
+          "color": "X",
+          "action": "F8"
+        },
+        {
+          "color": "O",
+          "action": "F7"
+        },
+        {
+          "color": "X",
+          "action": "B3"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "E2"
+        },
+        {
+          "color": "O",
+          "action": "B1"
+        },
+        {
+          "color": "X",
+          "action": "A4"
+        },
+        {
+          "color": "O",
+          "action": "G2"
+        },
+        {
+          "color": "X",
+          "action": "G7"
+        },
+        {
+          "color": "O",
+          "action": "H8"
+        },
+        {
+          "color": "X",
+          "action": "G8"
+        },
+        {
+          "color": "O",
+          "action": "B8"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": "H2"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": "H7"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "roxanne",
+      "iterations": 64,
+      "seed": 101,
+      "ai_color": "X",
+      "outcome": "win",
+      "black": 40,
+      "white": 24,
+      "ai_disc_margin": 16,
+      "moves": 60,
+      "passes": 3,
+      "ai_total_seconds": 7.827370583006996,
+      "ai_moves": 31,
+      "max_move_seconds": 0.5080405420012539,
+      "total_iterations": 1984,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "OXOOOOOX",
+        "XXXXXXXX",
+        "XXOXOXXX",
+        "XOXOXXOX",
+        "XOOXXXOX",
+        "XOXXXOXX",
+        "XXXXXXXX",
+        "OOOOOOOO"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "F6"
+        },
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "D6"
+        },
+        {
+          "color": "X",
+          "action": "C7"
+        },
+        {
+          "color": "O",
+          "action": "C6"
+        },
+        {
+          "color": "X",
+          "action": "C3"
+        },
+        {
+          "color": "O",
+          "action": "F3"
+        },
+        {
+          "color": "X",
+          "action": "F4"
+        },
+        {
+          "color": "O",
+          "action": "E3"
+        },
+        {
+          "color": "X",
+          "action": "C5"
+        },
+        {
+          "color": "O",
+          "action": "C4"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "C8"
+        },
+        {
+          "color": "X",
+          "action": "D2"
+        },
+        {
+          "color": "O",
+          "action": "D3"
+        },
+        {
+          "color": "X",
+          "action": "B6"
+        },
+        {
+          "color": "O",
+          "action": "F8"
+        },
+        {
+          "color": "X",
+          "action": "F2"
+        },
+        {
+          "color": "O",
+          "action": "C1"
+        },
+        {
+          "color": "X",
+          "action": "E2"
+        },
+        {
+          "color": "O",
+          "action": "A6"
+        },
+        {
+          "color": "X",
+          "action": "B8"
+        },
+        {
+          "color": "O",
+          "action": "A8"
+        },
+        {
+          "color": "X",
+          "action": "G6"
+        },
+        {
+          "color": "O",
+          "action": "H6"
+        },
+        {
+          "color": "X",
+          "action": "E1"
+        },
+        {
+          "color": "O",
+          "action": "F1"
+        },
+        {
+          "color": "X",
+          "action": "G4"
+        },
+        {
+          "color": "O",
+          "action": "H3"
+        },
+        {
+          "color": "X",
+          "action": "A7"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "G3"
+        },
+        {
+          "color": "O",
+          "action": "H4"
+        },
+        {
+          "color": "X",
+          "action": "E7"
+        },
+        {
+          "color": "O",
+          "action": "E8"
+        },
+        {
+          "color": "X",
+          "action": "B4"
+        },
+        {
+          "color": "O",
+          "action": "A3"
+        },
+        {
+          "color": "X",
+          "action": "A4"
+        },
+        {
+          "color": "O",
+          "action": "A5"
+        },
+        {
+          "color": "X",
+          "action": "H5"
+        },
+        {
+          "color": "O",
+          "action": "D8"
+        },
+        {
+          "color": "X",
+          "action": "C2"
+        },
+        {
+          "color": "O",
+          "action": "B3"
+        },
+        {
+          "color": "X",
+          "action": "B2"
+        },
+        {
+          "color": "O",
+          "action": "A1"
+        },
+        {
+          "color": "X",
+          "action": "D7"
+        },
+        {
+          "color": "O",
+          "action": "G5"
+        },
+        {
+          "color": "X",
+          "action": "G8"
+        },
+        {
+          "color": "O",
+          "action": "H8"
+        },
+        {
+          "color": "X",
+          "action": "B7"
+        },
+        {
+          "color": "O",
+          "action": "B5"
+        },
+        {
+          "color": "X",
+          "action": "A2"
+        },
+        {
+          "color": "O",
+          "action": "G7"
+        },
+        {
+          "color": "X",
+          "action": "B1"
+        },
+        {
+          "color": "O",
+          "action": "G2"
+        },
+        {
+          "color": "X",
+          "action": "H1"
+        },
+        {
+          "color": "O",
+          "action": "G1"
+        },
+        {
+          "color": "X",
+          "action": "H2"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": "H7"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "roxanne",
+      "iterations": 64,
+      "seed": 101,
+      "ai_color": "O",
+      "outcome": "win",
+      "black": 25,
+      "white": 39,
+      "ai_disc_margin": 14,
+      "moves": 60,
+      "passes": 2,
+      "ai_total_seconds": 7.589298790990142,
+      "ai_moves": 30,
+      "max_move_seconds": 0.5098473749967525,
+      "total_iterations": 1920,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "OOOOOOOO",
+        "XOOOXXOX",
+        "XOOOOOOX",
+        "XOXOOOOX",
+        "XOOOXOOX",
+        "XOXOOOOX",
+        "OOOOOOXX",
+        "XXXXXXXX"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "F4"
+        },
+        {
+          "color": "X",
+          "action": "F3"
+        },
+        {
+          "color": "O",
+          "action": "F6"
+        },
+        {
+          "color": "X",
+          "action": "D6"
+        },
+        {
+          "color": "O",
+          "action": "F2"
+        },
+        {
+          "color": "X",
+          "action": "C3"
+        },
+        {
+          "color": "O",
+          "action": "D3"
+        },
+        {
+          "color": "X",
+          "action": "E3"
+        },
+        {
+          "color": "O",
+          "action": "C2"
+        },
+        {
+          "color": "X",
+          "action": "C1"
+        },
+        {
+          "color": "O",
+          "action": "C5"
+        },
+        {
+          "color": "X",
+          "action": "G3"
+        },
+        {
+          "color": "O",
+          "action": "E2"
+        },
+        {
+          "color": "X",
+          "action": "C6"
+        },
+        {
+          "color": "O",
+          "action": "H3"
+        },
+        {
+          "color": "X",
+          "action": "C4"
+        },
+        {
+          "color": "O",
+          "action": "G5"
+        },
+        {
+          "color": "X",
+          "action": "F1"
+        },
+        {
+          "color": "O",
+          "action": "B3"
+        },
+        {
+          "color": "X",
+          "action": "A4"
+        },
+        {
+          "color": "O",
+          "action": "B5"
+        },
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "B4"
+        },
+        {
+          "color": "X",
+          "action": "A3"
+        },
+        {
+          "color": "O",
+          "action": "D7"
+        },
+        {
+          "color": "X",
+          "action": "A6"
+        },
+        {
+          "color": "O",
+          "action": "B6"
+        },
+        {
+          "color": "X",
+          "action": "D8"
+        },
+        {
+          "color": "O",
+          "action": "D2"
+        },
+        {
+          "color": "X",
+          "action": "H6"
+        },
+        {
+          "color": "O",
+          "action": "H4"
+        },
+        {
+          "color": "X",
+          "action": "E1"
+        },
+        {
+          "color": "O",
+          "action": "E8"
+        },
+        {
+          "color": "X",
+          "action": "F8"
+        },
+        {
+          "color": "O",
+          "action": "G4"
+        },
+        {
+          "color": "X",
+          "action": "H5"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "C8"
+        },
+        {
+          "color": "O",
+          "action": "F7"
+        },
+        {
+          "color": "X",
+          "action": "G6"
+        },
+        {
+          "color": "O",
+          "action": "H7"
+        },
+        {
+          "color": "X",
+          "action": "G2"
+        },
+        {
+          "color": "O",
+          "action": "B7"
+        },
+        {
+          "color": "X",
+          "action": "A8"
+        },
+        {
+          "color": "O",
+          "action": "A7"
+        },
+        {
+          "color": "X",
+          "action": "B2"
+        },
+        {
+          "color": "O",
+          "action": "B8"
+        },
+        {
+          "color": "X",
+          "action": "G7"
+        },
+        {
+          "color": "O",
+          "action": "H1"
+        },
+        {
+          "color": "X",
+          "action": "C7"
+        },
+        {
+          "color": "O",
+          "action": "G1"
+        },
+        {
+          "color": "X",
+          "action": "A5"
+        },
+        {
+          "color": "O",
+          "action": "A1"
+        },
+        {
+          "color": "X",
+          "action": "A2"
+        },
+        {
+          "color": "O",
+          "action": "B1"
+        },
+        {
+          "color": "X",
+          "action": "H2"
+        },
+        {
+          "color": "O",
+          "action": "G8"
+        },
+        {
+          "color": "X",
+          "action": "H8"
+        },
+        {
+          "color": "O",
+          "action": "E7"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "roxanne",
+      "iterations": 64,
+      "seed": 102,
+      "ai_color": "X",
+      "outcome": "win",
+      "black": 37,
+      "white": 27,
+      "ai_disc_margin": 10,
+      "moves": 60,
+      "passes": 3,
+      "ai_total_seconds": 7.847992953029461,
+      "ai_moves": 31,
+      "max_move_seconds": 0.5032641669968143,
+      "total_iterations": 1984,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "OOOOOOOO",
+        "XXXXXXXX",
+        "OXOXOOXX",
+        "OXXOOXOX",
+        "OXXXXXOX",
+        "OXOXXXOX",
+        "OXXXXXXX",
+        "OXXXOOOO"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "D3"
+        },
+        {
+          "color": "O",
+          "action": "C3"
+        },
+        {
+          "color": "X",
+          "action": "B3"
+        },
+        {
+          "color": "O",
+          "action": "D6"
+        },
+        {
+          "color": "X",
+          "action": "C4"
+        },
+        {
+          "color": "O",
+          "action": "F3"
+        },
+        {
+          "color": "X",
+          "action": "F6"
+        },
+        {
+          "color": "O",
+          "action": "E6"
+        },
+        {
+          "color": "X",
+          "action": "F4"
+        },
+        {
+          "color": "O",
+          "action": "E3"
+        },
+        {
+          "color": "X",
+          "action": "G3"
+        },
+        {
+          "color": "O",
+          "action": "C2"
+        },
+        {
+          "color": "X",
+          "action": "E7"
+        },
+        {
+          "color": "O",
+          "action": "C5"
+        },
+        {
+          "color": "X",
+          "action": "B1"
+        },
+        {
+          "color": "O",
+          "action": "F5"
+        },
+        {
+          "color": "X",
+          "action": "D7"
+        },
+        {
+          "color": "O",
+          "action": "C8"
+        },
+        {
+          "color": "X",
+          "action": "C6"
+        },
+        {
+          "color": "O",
+          "action": "E8"
+        },
+        {
+          "color": "X",
+          "action": "F8"
+        },
+        {
+          "color": "O",
+          "action": "B6"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "C1"
+        },
+        {
+          "color": "X",
+          "action": "B2"
+        },
+        {
+          "color": "O",
+          "action": "A1"
+        },
+        {
+          "color": "X",
+          "action": "A7"
+        },
+        {
+          "color": "O",
+          "action": "H3"
+        },
+        {
+          "color": "X",
+          "action": "E2"
+        },
+        {
+          "color": "O",
+          "action": "A3"
+        },
+        {
+          "color": "X",
+          "action": "D2"
+        },
+        {
+          "color": "O",
+          "action": "F1"
+        },
+        {
+          "color": "X",
+          "action": "F2"
+        },
+        {
+          "color": "O",
+          "action": "A6"
+        },
+        {
+          "color": "X",
+          "action": "A5"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "B7"
+        },
+        {
+          "color": "O",
+          "action": "E1"
+        },
+        {
+          "color": "X",
+          "action": "G1"
+        },
+        {
+          "color": "O",
+          "action": "A8"
+        },
+        {
+          "color": "X",
+          "action": "B4"
+        },
+        {
+          "color": "O",
+          "action": "H1"
+        },
+        {
+          "color": "X",
+          "action": "G4"
+        },
+        {
+          "color": "O",
+          "action": "H4"
+        },
+        {
+          "color": "X",
+          "action": "A2"
+        },
+        {
+          "color": "O",
+          "action": "A4"
+        },
+        {
+          "color": "X",
+          "action": "B5"
+        },
+        {
+          "color": "O",
+          "action": "G6"
+        },
+        {
+          "color": "X",
+          "action": "G5"
+        },
+        {
+          "color": "O",
+          "action": "H6"
+        },
+        {
+          "color": "X",
+          "action": "G8"
+        },
+        {
+          "color": "O",
+          "action": "H8"
+        },
+        {
+          "color": "X",
+          "action": "D8"
+        },
+        {
+          "color": "O",
+          "action": "C7"
+        },
+        {
+          "color": "X",
+          "action": "H7"
+        },
+        {
+          "color": "O",
+          "action": "H5"
+        },
+        {
+          "color": "X",
+          "action": "G7"
+        },
+        {
+          "color": "O",
+          "action": "G2"
+        },
+        {
+          "color": "X",
+          "action": "H2"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": "B8"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "roxanne",
+      "iterations": 64,
+      "seed": 102,
+      "ai_color": "O",
+      "outcome": "win",
+      "black": 31,
+      "white": 33,
+      "ai_disc_margin": 2,
+      "moves": 60,
+      "passes": 2,
+      "ai_total_seconds": 7.5578622030006954,
+      "ai_moves": 30,
+      "max_move_seconds": 0.5022931249986868,
+      "total_iterations": 1920,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "OXXXXXOX",
+        "OOOOOOOO",
+        "OXXXXOOO",
+        "OXXXOOOO",
+        "OXXXXXOO",
+        "OXXOXXOO",
+        "OOOOOXOO",
+        "XXXXXXXX"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "D6"
+        },
+        {
+          "color": "X",
+          "action": "C6"
+        },
+        {
+          "color": "O",
+          "action": "F4"
+        },
+        {
+          "color": "X",
+          "action": "F3"
+        },
+        {
+          "color": "O",
+          "action": "B6"
+        },
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "G3"
+        },
+        {
+          "color": "X",
+          "action": "D3"
+        },
+        {
+          "color": "O",
+          "action": "C4"
+        },
+        {
+          "color": "X",
+          "action": "E3"
+        },
+        {
+          "color": "O",
+          "action": "F2"
+        },
+        {
+          "color": "X",
+          "action": "C3"
+        },
+        {
+          "color": "O",
+          "action": "F7"
+        },
+        {
+          "color": "X",
+          "action": "C5"
+        },
+        {
+          "color": "O",
+          "action": "F6"
+        },
+        {
+          "color": "X",
+          "action": "H3"
+        },
+        {
+          "color": "O",
+          "action": "E2"
+        },
+        {
+          "color": "X",
+          "action": "F8"
+        },
+        {
+          "color": "O",
+          "action": "G5"
+        },
+        {
+          "color": "X",
+          "action": "A6"
+        },
+        {
+          "color": "O",
+          "action": "D7"
+        },
+        {
+          "color": "X",
+          "action": "F1"
+        },
+        {
+          "color": "O",
+          "action": "E1"
+        },
+        {
+          "color": "X",
+          "action": "H5"
+        },
+        {
+          "color": "O",
+          "action": "G2"
+        },
+        {
+          "color": "X",
+          "action": "H1"
+        },
+        {
+          "color": "O",
+          "action": "G6"
+        },
+        {
+          "color": "X",
+          "action": "H6"
+        },
+        {
+          "color": "O",
+          "action": "C7"
+        },
+        {
+          "color": "X",
+          "action": "C8"
+        },
+        {
+          "color": "O",
+          "action": "B3"
+        },
+        {
+          "color": "X",
+          "action": "A3"
+        },
+        {
+          "color": "O",
+          "action": "H2"
+        },
+        {
+          "color": "X",
+          "action": "D1"
+        },
+        {
+          "color": "O",
+          "action": "B4"
+        },
+        {
+          "color": "X",
+          "action": "A5"
+        },
+        {
+          "color": "O",
+          "action": "B8"
+        },
+        {
+          "color": "X",
+          "action": "A8"
+        },
+        {
+          "color": "O",
+          "action": "E7"
+        },
+        {
+          "color": "X",
+          "action": "E8"
+        },
+        {
+          "color": "O",
+          "action": "A4"
+        },
+        {
+          "color": "X",
+          "action": "D8"
+        },
+        {
+          "color": "O",
+          "action": "C2"
+        },
+        {
+          "color": "X",
+          "action": "C1"
+        },
+        {
+          "color": "O",
+          "action": "A7"
+        },
+        {
+          "color": "X",
+          "action": "H4"
+        },
+        {
+          "color": "O",
+          "action": "G1"
+        },
+        {
+          "color": "X",
+          "action": "D2"
+        },
+        {
+          "color": "O",
+          "action": "B7"
+        },
+        {
+          "color": "X",
+          "action": "B5"
+        },
+        {
+          "color": "O",
+          "action": "G4"
+        },
+        {
+          "color": "X",
+          "action": "B2"
+        },
+        {
+          "color": "O",
+          "action": "A1"
+        },
+        {
+          "color": "X",
+          "action": "B1"
+        },
+        {
+          "color": "O",
+          "action": "G7"
+        },
+        {
+          "color": "X",
+          "action": "H8"
+        },
+        {
+          "color": "O",
+          "action": "H7"
+        },
+        {
+          "color": "X",
+          "action": "G8"
+        },
+        {
+          "color": "O",
+          "action": "A2"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "roxanne",
+      "iterations": 64,
+      "seed": 103,
+      "ai_color": "X",
+      "outcome": "win",
+      "black": 37,
+      "white": 27,
+      "ai_disc_margin": 10,
+      "moves": 60,
+      "passes": 5,
+      "ai_total_seconds": 7.960267583941459,
+      "ai_moves": 32,
+      "max_move_seconds": 0.5081310829991708,
+      "total_iterations": 2048,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "OXXXXXXO",
+        "OOOOOOOO",
+        "OXOXXXXO",
+        "OXXXOXXO",
+        "OXXOXXXO",
+        "OXOXXXXO",
+        "OXXOOXXO",
+        "OXXXXXXX"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "C4"
+        },
+        {
+          "color": "O",
+          "action": "C3"
+        },
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "F6"
+        },
+        {
+          "color": "X",
+          "action": "C2"
+        },
+        {
+          "color": "O",
+          "action": "E3"
+        },
+        {
+          "color": "X",
+          "action": "F3"
+        },
+        {
+          "color": "O",
+          "action": "F4"
+        },
+        {
+          "color": "X",
+          "action": "G4"
+        },
+        {
+          "color": "O",
+          "action": "C5"
+        },
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "D6"
+        },
+        {
+          "color": "X",
+          "action": "D2"
+        },
+        {
+          "color": "O",
+          "action": "H3"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "C1"
+        },
+        {
+          "color": "X",
+          "action": "B6"
+        },
+        {
+          "color": "O",
+          "action": "C6"
+        },
+        {
+          "color": "X",
+          "action": "D7"
+        },
+        {
+          "color": "O",
+          "action": "A6"
+        },
+        {
+          "color": "X",
+          "action": "B4"
+        },
+        {
+          "color": "O",
+          "action": "C8"
+        },
+        {
+          "color": "X",
+          "action": "A7"
+        },
+        {
+          "color": "O",
+          "action": "A8"
+        },
+        {
+          "color": "X",
+          "action": "E7"
+        },
+        {
+          "color": "O",
+          "action": "D3"
+        },
+        {
+          "color": "X",
+          "action": "H5"
+        },
+        {
+          "color": "O",
+          "action": "F8"
+        },
+        {
+          "color": "X",
+          "action": "B7"
+        },
+        {
+          "color": "O",
+          "action": "A3"
+        },
+        {
+          "color": "X",
+          "action": "A5"
+        },
+        {
+          "color": "O",
+          "action": "A4"
+        },
+        {
+          "color": "X",
+          "action": "D8"
+        },
+        {
+          "color": "O",
+          "action": "E8"
+        },
+        {
+          "color": "X",
+          "action": "G5"
+        },
+        {
+          "color": "O",
+          "action": "H6"
+        },
+        {
+          "color": "X",
+          "action": "B3"
+        },
+        {
+          "color": "O",
+          "action": "H4"
+        },
+        {
+          "color": "X",
+          "action": "F2"
+        },
+        {
+          "color": "O",
+          "action": "F1"
+        },
+        {
+          "color": "X",
+          "action": "G6"
+        },
+        {
+          "color": "O",
+          "action": "C7"
+        },
+        {
+          "color": "X",
+          "action": "B2"
+        },
+        {
+          "color": "O",
+          "action": "A1"
+        },
+        {
+          "color": "X",
+          "action": "D1"
+        },
+        {
+          "color": "O",
+          "action": "E1"
+        },
+        {
+          "color": "X",
+          "action": "E2"
+        },
+        {
+          "color": "O",
+          "action": "G7"
+        },
+        {
+          "color": "X",
+          "action": "B1"
+        },
+        {
+          "color": "O",
+          "action": "A2"
+        },
+        {
+          "color": "X",
+          "action": "H8"
+        },
+        {
+          "color": "O",
+          "action": "H7"
+        },
+        {
+          "color": "X",
+          "action": "B5"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": "B8"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": "G2"
+        },
+        {
+          "color": "O",
+          "action": "H1"
+        },
+        {
+          "color": "X",
+          "action": "G1"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": "G3"
+        },
+        {
+          "color": "O",
+          "action": "H2"
+        },
+        {
+          "color": "X",
+          "action": "G8"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "roxanne",
+      "iterations": 64,
+      "seed": 103,
+      "ai_color": "O",
+      "outcome": "win",
+      "black": 19,
+      "white": 45,
+      "ai_disc_margin": 26,
+      "moves": 60,
+      "passes": 4,
+      "ai_total_seconds": 7.4935977509449,
+      "ai_moves": 31,
+      "max_move_seconds": 0.5059068330010632,
+      "total_iterations": 1984,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "XXXXXXOO",
+        "OOOOOOOX",
+        "OOOOOOOX",
+        "OXOOOXOX",
+        "OXOOOXOX",
+        "OOOOOOOX",
+        "OOOXXOOX",
+        "XOOOOOOO"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "D3"
+        },
+        {
+          "color": "O",
+          "action": "E3"
+        },
+        {
+          "color": "X",
+          "action": "F3"
+        },
+        {
+          "color": "O",
+          "action": "E2"
+        },
+        {
+          "color": "X",
+          "action": "F6"
+        },
+        {
+          "color": "O",
+          "action": "G4"
+        },
+        {
+          "color": "X",
+          "action": "F4"
+        },
+        {
+          "color": "O",
+          "action": "C6"
+        },
+        {
+          "color": "X",
+          "action": "C5"
+        },
+        {
+          "color": "O",
+          "action": "G5"
+        },
+        {
+          "color": "X",
+          "action": "F5"
+        },
+        {
+          "color": "O",
+          "action": "B5"
+        },
+        {
+          "color": "X",
+          "action": "D6"
+        },
+        {
+          "color": "O",
+          "action": "C3"
+        },
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "G6"
+        },
+        {
+          "color": "X",
+          "action": "C4"
+        },
+        {
+          "color": "O",
+          "action": "B4"
+        },
+        {
+          "color": "X",
+          "action": "A5"
+        },
+        {
+          "color": "O",
+          "action": "A4"
+        },
+        {
+          "color": "X",
+          "action": "A3"
+        },
+        {
+          "color": "O",
+          "action": "B3"
+        },
+        {
+          "color": "X",
+          "action": "H4"
+        },
+        {
+          "color": "O",
+          "action": "H5"
+        },
+        {
+          "color": "X",
+          "action": "F1"
+        },
+        {
+          "color": "O",
+          "action": "B6"
+        },
+        {
+          "color": "X",
+          "action": "A6"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "H6"
+        },
+        {
+          "color": "O",
+          "action": "G7"
+        },
+        {
+          "color": "X",
+          "action": "H3"
+        },
+        {
+          "color": "O",
+          "action": "C7"
+        },
+        {
+          "color": "X",
+          "action": "C8"
+        },
+        {
+          "color": "O",
+          "action": "D2"
+        },
+        {
+          "color": "X",
+          "action": "F8"
+        },
+        {
+          "color": "O",
+          "action": "E7"
+        },
+        {
+          "color": "X",
+          "action": "C1"
+        },
+        {
+          "color": "O",
+          "action": "B7"
+        },
+        {
+          "color": "X",
+          "action": "E8"
+        },
+        {
+          "color": "O",
+          "action": "F2"
+        },
+        {
+          "color": "X",
+          "action": "A8"
+        },
+        {
+          "color": "O",
+          "action": "D7"
+        },
+        {
+          "color": "X",
+          "action": "D8"
+        },
+        {
+          "color": "O",
+          "action": "B1"
+        },
+        {
+          "color": "X",
+          "action": "E1"
+        },
+        {
+          "color": "O",
+          "action": "G3"
+        },
+        {
+          "color": "X",
+          "action": "A1"
+        },
+        {
+          "color": "O",
+          "action": "C2"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "H8"
+        },
+        {
+          "color": "X",
+          "action": "B2"
+        },
+        {
+          "color": "O",
+          "action": "B8"
+        },
+        {
+          "color": "X",
+          "action": "G2"
+        },
+        {
+          "color": "O",
+          "action": "H1"
+        },
+        {
+          "color": "X",
+          "action": "H2"
+        },
+        {
+          "color": "O",
+          "action": "G1"
+        },
+        {
+          "color": "X",
+          "action": "H7"
+        },
+        {
+          "color": "O",
+          "action": "G8"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": "A2"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": "A7"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "roxanne",
+      "iterations": 64,
+      "seed": 104,
+      "ai_color": "X",
+      "outcome": "win",
+      "black": 46,
+      "white": 18,
+      "ai_disc_margin": 28,
+      "moves": 60,
+      "passes": 5,
+      "ai_total_seconds": 7.879299502004869,
+      "ai_moves": 32,
+      "max_move_seconds": 0.5114087090041721,
+      "total_iterations": 2048,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "OOOOOOOO",
+        "XXXXXXOX",
+        "XXXXOOXX",
+        "XXXXXXXX",
+        "XXXOXXXX",
+        "XXXXXXXX",
+        "XXXXXXXX",
+        "OXOOOOOX"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "C4"
+        },
+        {
+          "color": "O",
+          "action": "C3"
+        },
+        {
+          "color": "X",
+          "action": "D3"
+        },
+        {
+          "color": "O",
+          "action": "E3"
+        },
+        {
+          "color": "X",
+          "action": "C2"
+        },
+        {
+          "color": "O",
+          "action": "C6"
+        },
+        {
+          "color": "X",
+          "action": "F2"
+        },
+        {
+          "color": "O",
+          "action": "F3"
+        },
+        {
+          "color": "X",
+          "action": "D6"
+        },
+        {
+          "color": "O",
+          "action": "C5"
+        },
+        {
+          "color": "X",
+          "action": "E2"
+        },
+        {
+          "color": "O",
+          "action": "E6"
+        },
+        {
+          "color": "X",
+          "action": "G4"
+        },
+        {
+          "color": "O",
+          "action": "C1"
+        },
+        {
+          "color": "X",
+          "action": "B1"
+        },
+        {
+          "color": "O",
+          "action": "A1"
+        },
+        {
+          "color": "X",
+          "action": "D7"
+        },
+        {
+          "color": "O",
+          "action": "C8"
+        },
+        {
+          "color": "X",
+          "action": "B6"
+        },
+        {
+          "color": "O",
+          "action": "F1"
+        },
+        {
+          "color": "X",
+          "action": "B2"
+        },
+        {
+          "color": "O",
+          "action": "F4"
+        },
+        {
+          "color": "X",
+          "action": "E8"
+        },
+        {
+          "color": "O",
+          "action": "A6"
+        },
+        {
+          "color": "X",
+          "action": "F6"
+        },
+        {
+          "color": "O",
+          "action": "A3"
+        },
+        {
+          "color": "X",
+          "action": "D2"
+        },
+        {
+          "color": "O",
+          "action": "D8"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "F5"
+        },
+        {
+          "color": "X",
+          "action": "B4"
+        },
+        {
+          "color": "O",
+          "action": "F8"
+        },
+        {
+          "color": "X",
+          "action": "E1"
+        },
+        {
+          "color": "O",
+          "action": "H3"
+        },
+        {
+          "color": "X",
+          "action": "H4"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "G1"
+        },
+        {
+          "color": "O",
+          "action": "H1"
+        },
+        {
+          "color": "X",
+          "action": "G5"
+        },
+        {
+          "color": "O",
+          "action": "H6"
+        },
+        {
+          "color": "X",
+          "action": "H5"
+        },
+        {
+          "color": "O",
+          "action": "A5"
+        },
+        {
+          "color": "X",
+          "action": "A2"
+        },
+        {
+          "color": "O",
+          "action": "G3"
+        },
+        {
+          "color": "X",
+          "action": "A4"
+        },
+        {
+          "color": "O",
+          "action": "B3"
+        },
+        {
+          "color": "X",
+          "action": "H2"
+        },
+        {
+          "color": "O",
+          "action": "G6"
+        },
+        {
+          "color": "X",
+          "action": "G2"
+        },
+        {
+          "color": "O",
+          "action": "B5"
+        },
+        {
+          "color": "X",
+          "action": "B7"
+        },
+        {
+          "color": "O",
+          "action": "A8"
+        },
+        {
+          "color": "X",
+          "action": "A7"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": "B8"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": "C7"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": "E7"
+        },
+        {
+          "color": "O",
+          "action": "G7"
+        },
+        {
+          "color": "X",
+          "action": "H8"
+        },
+        {
+          "color": "O",
+          "action": "G8"
+        },
+        {
+          "color": "X",
+          "action": "H7"
+        },
+        {
+          "color": "O",
+          "action": null
+        },
+        {
+          "color": "X",
+          "action": null
+        }
+      ]
+    },
+    {
+      "policy": "roxanne",
+      "iterations": 64,
+      "seed": 104,
+      "ai_color": "O",
+      "outcome": "win",
+      "black": 19,
+      "white": 45,
+      "ai_disc_margin": 26,
+      "moves": 60,
+      "passes": 4,
+      "ai_total_seconds": 7.539211668961798,
+      "ai_moves": 31,
+      "max_move_seconds": 0.5068434169952525,
+      "total_iterations": 1984,
+      "budget_cutoffs": 0,
+      "final_board": [
+        "XOOOOOOX",
+        "XXOOOOOO",
+        "XOXOOOOO",
+        "XOOOXOXO",
+        "XOOOOOXO",
+        "XOXOOXOO",
+        "XOOXXOOO",
+        "XOOOOOOX"
+      ],
+      "trace": [
+        {
+          "color": "X",
+          "action": "E6"
+        },
+        {
+          "color": "O",
+          "action": "F4"
+        },
+        {
+          "color": "X",
+          "action": "F3"
+        },
+        {
+          "color": "O",
+          "action": "F2"
+        },
+        {
+          "color": "X",
+          "action": "C3"
+        },
+        {
+          "color": "O",
+          "action": "C4"
+        },
+        {
+          "color": "X",
+          "action": "D3"
+        },
+        {
+          "color": "O",
+          "action": "C2"
+        },
+        {
+          "color": "X",
+          "action": "E3"
+        },
+        {
+          "color": "O",
+          "action": "F5"
+        },
+        {
+          "color": "X",
+          "action": "B3"
+        },
+        {
+          "color": "O",
+          "action": "B4"
+        },
+        {
+          "color": "X",
+          "action": "C5"
+        },
+        {
+          "color": "O",
+          "action": "D7"
+        },
+        {
+          "color": "X",
+          "action": "C1"
+        },
+        {
+          "color": "O",
+          "action": "B2"
+        },
+        {
+          "color": "X",
+          "action": "A1"
+        },
+        {
+          "color": "O",
+          "action": "C6"
+        },
+        {
+          "color": "X",
+          "action": "D6"
+        },
+        {
+          "color": "O",
+          "action": "D2"
+        },
+        {
+          "color": "X",
+          "action": "A3"
+        },
+        {
+          "color": "O",
+          "action": "B6"
+        },
+        {
+          "color": "X",
+          "action": "E1"
+        },
+        {
+          "color": "O",
+          "action": "D1"
+        },
+        {
+          "color": "X",
+          "action": "F7"
+        },
+        {
+          "color": "O",
+          "action": "E7"
+        },
+        {
+          "color": "X",
+          "action": "F6"
+        },
+        {
+          "color": "O",
+          "action": "A2"
+        },
+        {
+          "color": "X",
+          "action": "F1"
+        },
+        {
+          "color": "O",
+          "action": "B1"
+        },
+        {
+          "color": "X",
+          "action": "C8"
+        },
+        {
+          "color": "O",
+          "action": "B5"
+        },
+        {
+          "color": "X",
+          "action": "F8"
+        },
+        {
+          "color": "O",
+          "action": "A4"
+        },
+        {
+          "color": "X",
+          "action": "A6"
+        },
+        {
+          "color": "O",
+          "action": "G2"
+        },
+        {
+          "color": "X",
+          "action": "H1"
+        },
+        {
+          "color": "O",
+          "action": "G3"
+        },
+        {
+          "color": "X",
+          "action": "H3"
+        },
+        {
+          "color": "O",
+          "action": "G7"
+        },
+        {
+          "color": "X",
+          "action": "H8"
+        },
+        {
+          "color": "O",
+          "action": "G5"
+        },
+        {
+          "color": "X",
+          "action": "A5"
+        },
+        {
+          "color": "O",
+          "action": "E8"
+        },
+        {
+          "color": "X",
+          "action": "H5"
+        },
+        {
+          "color": "O",
+          "action": "E2"
+        },
+        {
+          "color": "X",
+          "action": "D8"
+        },
+        {
+          "color": "O",
+          "action": "G6"
+        },
+        {
+          "color": "X",
+          "action": "H6"
+        },
+        {
+          "color": "O",
+          "action": "G4"
+        },
+        {
+          "color": "X",
+          "action": "H4"
+        },
+        {
+          "color": "O",
+          "action": "G1"
+        },
+        {
+          "color": "X",
+          "action": "C7"
+        },
+        {
+          "color": "O",
+          "action": "A7"
+        },
+        {
+          "color": "X",
+          "action": "A8"
+        },
+        {
+          "color": "O",
+          "action": "H2"
+        },
+        {
+          "color": "X",
+          "action": "B7"
+        },
+        {
+          "color": "O",
+          "action": "H7"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": "B8"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": "G8"
+        },
+        {
+          "color": "X",
+          "action": null
+        },
+        {
+          "color": "O",
+          "action": null
+        }
+      ]
+    }
+  ]
+}
